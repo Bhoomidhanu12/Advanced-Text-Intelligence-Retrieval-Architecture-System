@@ -1,0 +1,10 @@
+{
+  "document_id": "0645f7f4f0c747a1ad388d384888dc81",
+  "indexed": true,
+  "chunk_count": 1,
+  "index_schema_version": "bm25_index_v1",
+  "tokenizer_version": "tokenizer_v1",
+  "build_duration_ms": 0.849,
+  "warnings": [],
+  "stale": false
+}

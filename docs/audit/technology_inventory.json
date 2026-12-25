@@ -1,0 +1,218 @@
+{
+  "audit_date": "2026-12-16",
+  "git_commit": "5a0c81c",
+  "python": "3.12.10",
+  "environments": {
+    "backend_venv": {
+      "path": "backend/.venv",
+      "fastapi": true,
+      "uvicorn": true,
+      "pydantic": true,
+      "pymupdf": true,
+      "rank_bm25": true,
+      "numpy": true,
+      "sentence_transformers": false,
+      "transformers": false,
+      "torch": false,
+      "qdrant_client": false,
+      "liteparse": true,
+      "liteparse_native_dll": false,
+      "sqlalchemy": false,
+      "redis": false
+    },
+    "system_python_note": "System Python may have torch/transformers/peft; backend venv is the app runtime of record for this audit."
+  },
+  "technologies": [
+    {
+      "name": "FastAPI",
+      "selected": true,
+      "declared": true,
+      "imported": true,
+      "runtime_path": true,
+      "unit_tested": true,
+      "real_data": true,
+      "status": "IMPLEMENTED_AND_VERIFIED"
+    },
+    {
+      "name": "Uvicorn",
+      "selected": true,
+      "declared": true,
+      "imported": false,
+      "runtime_path": true,
+      "unit_tested": false,
+      "real_data": "UNKNOWN",
+      "status": "IMPLEMENTED_NOT_EMPIRICALLY_VALIDATED",
+      "notes": "Declared; started via CLI in docs; not imported in app code"
+    },
+    {
+      "name": "Pydantic / pydantic-settings",
+      "selected": true,
+      "declared": true,
+      "imported": true,
+      "runtime_path": true,
+      "unit_tested": true,
+      "real_data": true,
+      "status": "IMPLEMENTED_AND_VERIFIED"
+    },
+    {
+      "name": "React + Vite + TypeScript",
+      "selected": true,
+      "declared": true,
+      "imported": true,
+      "runtime_path": true,
+      "unit_tested": false,
+      "real_data": "UNKNOWN",
+      "status": "PARTIALLY_IMPLEMENTED",
+      "notes": "UI covers M0/M1 upload/parse only; no search/QA UI"
+    },
+    {
+      "name": "PyMuPDF",
+      "selected": true,
+      "declared": true,
+      "imported": true,
+      "runtime_path": true,
+      "unit_tested": true,
+      "real_data": true,
+      "status": "IMPLEMENTED_AND_VERIFIED"
+    },
+    {
+      "name": "LiteParse + OCRia-nano",
+      "selected": true,
+      "declared": "optional_commented",
+      "imported": true,
+      "runtime_path": "blocked_on_host",
+      "unit_tested": true,
+      "real_data": false,
+      "status": "PARTIALLY_IMPLEMENTED",
+      "notes": "Adapter + mocked tests; native DLL blocked by Windows Application Control"
+    },
+    {
+      "name": "rank-bm25 BM25Okapi",
+      "selected": true,
+      "declared": true,
+      "imported": true,
+      "runtime_path": true,
+      "unit_tested": true,
+      "real_data": true,
+      "status": "IMPLEMENTED_AND_VERIFIED"
+    },
+    {
+      "name": "NumPy dense vectors",
+      "selected": true,
+      "declared": true,
+      "imported": true,
+      "runtime_path": true,
+      "unit_tested": true,
+      "real_data": "mock_embeddings_in_pilot",
+      "status": "IMPLEMENTED_AND_VERIFIED"
+    },
+    {
+      "name": "Qdrant",
+      "selected": true,
+      "declared": false,
+      "imported": false,
+      "runtime_path": false,
+      "unit_tested": false,
+      "real_data": false,
+      "status": "PLANNED",
+      "notes": "Vision/PRD candidate; deferred in M5 decisions; not integrated"
+    },
+    {
+      "name": "sentence-transformers embeddings",
+      "selected": true,
+      "declared": "optional_commented",
+      "imported": true,
+      "runtime_path": false,
+      "unit_tested": "mock_default_integration_skipped",
+      "real_data": false,
+      "status": "CONFIGURED_ONLY",
+      "notes": "Default config sentence_transformers; venv lacks package; silent mock fallback exists"
+    },
+    {
+      "name": "CrossEncoder ms-marco-MiniLM-L-6-v2",
+      "selected": true,
+      "declared": "optional_commented",
+      "imported": true,
+      "runtime_path": false,
+      "unit_tested": "mock_default",
+      "real_data": false,
+      "status": "CONFIGURED_ONLY"
+    },
+    {
+      "name": "Qwen2.5-1.5B-Instruct LLM",
+      "selected": true,
+      "declared": "optional_commented",
+      "imported": true,
+      "runtime_path": false,
+      "unit_tested": "mock_default",
+      "real_data": false,
+      "status": "CONFIGURED_ONLY"
+    },
+    {
+      "name": "Mistral-7B + LoRA STAIR",
+      "selected": true,
+      "declared": false,
+      "imported": false,
+      "runtime_path": false,
+      "unit_tested": "fixture_scaffold",
+      "real_data": false,
+      "status": "BLOCKED"
+    },
+    {
+      "name": "SQLAlchemy",
+      "selected": false,
+      "declared": false,
+      "imported": false,
+      "runtime_path": false,
+      "unit_tested": false,
+      "real_data": false,
+      "status": "PLANNED",
+      "notes": "Not used; filesystem JSON instead"
+    },
+    {
+      "name": "Redis",
+      "selected": false,
+      "declared": false,
+      "imported": false,
+      "runtime_path": false,
+      "unit_tested": false,
+      "real_data": false,
+      "status": "PLANNED"
+    },
+    {
+      "name": "Docker / CI",
+      "selected": false,
+      "declared": false,
+      "imported": false,
+      "runtime_path": false,
+      "unit_tested": false,
+      "real_data": false,
+      "status": "PLANNED",
+      "notes": "No Dockerfile or .github workflows found"
+    },
+    {
+      "name": "LangGraph",
+      "selected": true,
+      "declared": false,
+      "imported": false,
+      "runtime_path": false,
+      "unit_tested": false,
+      "real_data": false,
+      "status": "PLANNED",
+      "notes": "PRD assumption; custom AgenticOrchestrator used instead"
+    }
+  ],
+  "qdrant_verification": {
+    "installed": false,
+    "imported": false,
+    "client_instantiated": false,
+    "collection_created": false,
+    "embeddings_stored": false,
+    "dense_queries_qdrant": false,
+    "hybrid_uses_qdrant": false,
+    "uses_numpy_instead": true,
+    "documented_or_planned_only": true,
+    "actual_retrieval_evidence": null,
+    "statement": "Qdrant is an architecture decision, not an implemented database integration."
+  }
+}

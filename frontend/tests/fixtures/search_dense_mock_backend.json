@@ -1,0 +1,77 @@
+{
+ "query": "lexical keyword search",
+ "query_tokens": [],
+ "retrieval_method": "dense",
+ "index_schema_version": "dense_index_v1",
+ "tokenizer_version": null,
+ "bm25_k1": null,
+ "bm25_b": null,
+ "embedding_model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+ "embedding_dimension": 32,
+ "similarity_metric": "cosine",
+ "top_k": 3,
+ "min_score": null,
+ "document_ids_filter": [],
+ "section_path_contains": null,
+ "total_candidates": 2,
+ "total_results": 1,
+ "search_duration_ms": 0.596,
+ "results": [
+  {
+   "chunk_id": "603b2f8894b8b0b17aa6",
+   "document_id": "ab06dc20f4c4436eb7ab6d149976f420",
+   "rank": 1,
+   "score": 0.03638182580471039,
+   "score_type": "dense",
+   "bm25_score": null,
+   "dense_score": 0.03638182580471039,
+   "hybrid_score": null,
+   "bm25_rank": null,
+   "dense_rank": null,
+   "contributing_retrievers": [],
+   "text": "Methods\nDense retrieval embeds text into vectors for cosine similarity.\n",
+   "section_title": "Page 2",
+   "section_path": "Page 2",
+   "physical_page_indices": [
+    1
+   ],
+   "page_labels": [
+    null
+   ],
+   "start_physical_page_index": 1,
+   "end_physical_page_index": 1,
+   "node_id": "2ad73ce1b9a8c933",
+   "parent_node_id": null,
+   "chunk_index": 0,
+   "text_hash": "dd64c61b9060ed9a",
+   "retrieval_method": "dense",
+   "source_start_offset": null,
+   "source_end_offset": null,
+   "rerank_score": null,
+   "rerank_rank": null,
+   "reranker_model": null
+  }
+ ],
+ "warnings": [],
+ "backends": [
+  {
+   "component": "embedding",
+   "kind": "mock",
+   "state": "loaded",
+   "backend": "mock",
+   "configured_backend": "mock",
+   "model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+   "configured_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+   "model_revision": "mock-1",
+   "device": null,
+   "model_loaded": true,
+   "identity_source": "instance",
+   "error_code": null,
+   "error": null,
+   "inference_calls": 2,
+   "inference_failures": 0,
+   "inference_succeeded": true,
+   "last_error": null
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "fixture_id": "ranking_ci_v1",
+  "evaluation_type": "deterministic_ci",
+  "relevance_level": "chunk_id",
+  "queries": [
+    {
+      "query_id": "ci_q1",
+      "relevant_ids": ["gold"],
+      "rankings": {
+        "bm25": ["d1", "d2", "gold", "d3"],
+        "dense": ["gold", "d1", "d2", "d3"],
+        "hybrid": ["gold", "d2", "d1", "d3"],
+        "hybrid_rerank": ["gold", "d1", "d2", "d3"]
+      }
+    },
+    {
+      "query_id": "ci_q2",
+      "relevant_ids": ["a", "b"],
+      "rankings": {
+        "bm25": ["x", "a", "y", "b"],
+        "dense": ["b", "x", "a", "y"],
+        "hybrid": ["a", "b", "x", "y"],
+        "hybrid_rerank": ["b", "a", "x", "y"]
+      }
+    },
+    {
+      "query_id": "ci_q3_unanswerable",
+      "relevant_ids": [],
+      "rankings": {
+        "bm25": ["x", "y"],
+        "dense": ["y", "x"],
+        "hybrid": ["x", "y"],
+        "hybrid_rerank": ["y", "x"]
+      }
+    }
+  ]
+}

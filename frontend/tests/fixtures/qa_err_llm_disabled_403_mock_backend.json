@@ -1,0 +1,10 @@
+{
+ "http_status": 403,
+ "body": {
+  "error": {
+   "code": "llm_disabled",
+   "message": "Grounded QA is disabled",
+   "details": {}
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "http_status": 422,
+ "body": {
+  "error": {
+   "code": "validation_error",
+   "message": "Request validation failed: body.retrieval_mode: Input should be 'hybrid' or 'rerank'",
+   "details": {
+    "errors": [
+     {
+      "loc": [
+       "body",
+       "retrieval_mode"
+      ],
+      "msg": "Input should be 'hybrid' or 'rerank'",
+      "type": "literal_error"
+     }
+    ],
+    "total_errors": 1
+   }
+  }
+ }
+}

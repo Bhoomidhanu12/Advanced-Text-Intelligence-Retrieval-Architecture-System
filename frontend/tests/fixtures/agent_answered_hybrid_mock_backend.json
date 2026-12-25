@@ -1,0 +1,272 @@
+{
+  "http_status": 200,
+  "body": {
+    "execution_id": "797234a6358c498287d076afbea0001f",
+    "question": "The author explains the central argument with clear reasoning.",
+    "subquestions": [
+      {
+        "subquestion_id": "b5aaeba68e8c3e44",
+        "text": "The author explains the central argument with clear reasoning.",
+        "purpose": "answer_original",
+        "dependency_ids": [],
+        "status": "complete"
+      }
+    ],
+    "answer": "Based on the evidence: The author explains the central argument with clear reasoning.",
+    "status": "answered",
+    "claims": [
+      {
+        "claim_id": "c1",
+        "claim_text": "The author explains the central argument with clear reasoning.",
+        "supporting_evidence_ids": [
+          "c0e2be530a3c4338a2ab"
+        ],
+        "citation_ids": [
+          "79de0f67111feccf5d81"
+        ],
+        "support_status": "supported"
+      }
+    ],
+    "citations": [
+      {
+        "citation_id": "79de0f67111feccf5d81",
+        "evidence_id": "c0e2be530a3c4338a2ab",
+        "document_id": "63795e56bcce43bd9c326f80fcf0b221",
+        "chunk_id": "d5b6ebedcef19fbd903e",
+        "section_title": "Sec1",
+        "section_path": "Sec1",
+        "physical_page_indices": [
+          0
+        ],
+        "page_labels": [
+          null
+        ],
+        "source_start_offset": 0,
+        "source_end_offset": 63,
+        "display_label": "a.pdf \u2014 Sec1 \u2014 physical p. 0",
+        "validation_status": "valid_with_warnings",
+        "warnings": [],
+        "created_at": "2026-12-20T09:16:16.440742Z",
+        "updated_at": "2026-12-20T09:16:16.440742Z",
+        "stale": false
+      }
+    ],
+    "verification_summaries": [
+      {
+        "claim_id": "c1",
+        "claim_text": "The author explains the central argument with clear reasoning.",
+        "evidence_ids_examined": [
+          "c0e2be530a3c4338a2ab"
+        ],
+        "citation_ids_examined": [
+          "79de0f67111feccf5d81"
+        ],
+        "outcome": "supported",
+        "explanation": "Structural overlap 1.00 with validated evidence",
+        "verifier_method": "structural_overlap_v1",
+        "verified_at": "2026-12-20T09:16:16.453235Z",
+        "warnings": [],
+        "attempts": 1,
+        "error": null
+      }
+    ],
+    "evidence_ids": [
+      "c0e2be530a3c4338a2ab",
+      "c7f312fb7677878c8fb2",
+      "780bf46cb103ad2bb999"
+    ],
+    "evidence": [
+      {
+        "evidence_id": "c0e2be530a3c4338a2ab",
+        "document_id": "63795e56bcce43bd9c326f80fcf0b221",
+        "chunk_id": "d5b6ebedcef19fbd903e",
+        "node_id": "e16e45d5dd40f8b1",
+        "section_title": "Sec1",
+        "section_path": "Sec1",
+        "source_text": "The author explains the central argument with clear reasoning.\n",
+        "physical_page_indices": [
+          0
+        ],
+        "page_labels": [
+          null
+        ],
+        "start_physical_page_index": 0,
+        "end_physical_page_index": 0,
+        "source_start_offset": 0,
+        "source_end_offset": 63,
+        "text_hash": "08ffdc859e77e9d5",
+        "extraction_mode": "chunk",
+        "retrieval_method": "hybrid",
+        "bm25_rank": 1,
+        "dense_rank": 1,
+        "bm25_score": 4.874437085924816,
+        "dense_score": 1.0000001192092896,
+        "hybrid_score": 0.03278688524590164,
+        "rerank_score": null,
+        "rerank_rank": null,
+        "contributing_retrievers": [
+          "bm25",
+          "dense"
+        ],
+        "validation_status": "valid_with_warnings",
+        "warnings": [
+          "Printed page labels unavailable"
+        ],
+        "query": "The author explains the central argument with clear reasoning.",
+        "created_at": "2026-12-20T09:16:16.439223Z",
+        "updated_at": "2026-12-20T09:16:16.439223Z",
+        "stale": false
+      },
+      {
+        "evidence_id": "c7f312fb7677878c8fb2",
+        "document_id": "63795e56bcce43bd9c326f80fcf0b221",
+        "chunk_id": "526b183d0b0cea22d305",
+        "node_id": "78597268fc6e0b92",
+        "section_title": "Sec3",
+        "section_path": "Sec3",
+        "source_text": "Budget planning requires careful forecasting every quarter.\n",
+        "physical_page_indices": [
+          2
+        ],
+        "page_labels": [
+          null
+        ],
+        "start_physical_page_index": 2,
+        "end_physical_page_index": 2,
+        "source_start_offset": 128,
+        "source_end_offset": 188,
+        "text_hash": "7db1774e89e9636a",
+        "extraction_mode": "chunk",
+        "retrieval_method": "hybrid",
+        "bm25_rank": null,
+        "dense_rank": 2,
+        "bm25_score": null,
+        "dense_score": 0.16380487382411957,
+        "hybrid_score": 0.016129032258064516,
+        "rerank_score": null,
+        "rerank_rank": null,
+        "contributing_retrievers": [
+          "dense"
+        ],
+        "validation_status": "valid_with_warnings",
+        "warnings": [
+          "Printed page labels unavailable"
+        ],
+        "query": "The author explains the central argument with clear reasoning.",
+        "created_at": "2026-12-20T09:16:16.443231Z",
+        "updated_at": "2026-12-20T09:16:16.443231Z",
+        "stale": false
+      },
+      {
+        "evidence_id": "780bf46cb103ad2bb999",
+        "document_id": "63795e56bcce43bd9c326f80fcf0b221",
+        "chunk_id": "2030460056a5478944f4",
+        "node_id": "ea69640b0fc38c03",
+        "section_title": "Sec2",
+        "section_path": "Sec2",
+        "source_text": "Retrieval uses lexical matching and dense vectors for ranking.\n",
+        "physical_page_indices": [
+          1
+        ],
+        "page_labels": [
+          null
+        ],
+        "start_physical_page_index": 1,
+        "end_physical_page_index": 1,
+        "source_start_offset": 64,
+        "source_end_offset": 127,
+        "text_hash": "7e3fb6535906d5be",
+        "extraction_mode": "chunk",
+        "retrieval_method": "hybrid",
+        "bm25_rank": null,
+        "dense_rank": 3,
+        "bm25_score": null,
+        "dense_score": 0.05199744924902916,
+        "hybrid_score": 0.015873015873015872,
+        "rerank_score": null,
+        "rerank_rank": null,
+        "contributing_retrievers": [
+          "dense"
+        ],
+        "validation_status": "valid_with_warnings",
+        "warnings": [
+          "Printed page labels unavailable"
+        ],
+        "query": "The author explains the central argument with clear reasoning.",
+        "created_at": "2026-12-20T09:16:16.446272Z",
+        "updated_at": "2026-12-20T09:16:16.446272Z",
+        "stale": false
+      }
+    ],
+    "iteration_count": 1,
+    "stopping_reason": "all_claims_verified",
+    "retrieval_action_count": 1,
+    "total_duration_ms": 22.432,
+    "warnings": [],
+    "metadata": {
+      "complexity": "simple",
+      "stage_timings_ms": {
+        "decomposition_ms": 0.361,
+        "generation_ms": 0.072,
+        "verification_ms": 0.05,
+        "total_ms": 22.432
+      },
+      "model_metadata": {
+        "llm_backend": "mock",
+        "llm_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "verifier": "structural_overlap_v1",
+        "generation_calls": 1,
+        "llm_invoked": true,
+        "llm_effective_backend": "mock",
+        "llm_effective_kind": "mock",
+        "llm_effective_model_id": "mock/Qwen/Qwen2.5-1.5B-Instruct",
+        "backend_kinds": {
+          "embedding": "mock",
+          "llm": "mock"
+        }
+      },
+      "max_iterations": 3,
+      "max_subquestions": 5
+    },
+    "backends": [
+      {
+        "component": "embedding",
+        "kind": "mock",
+        "state": "loaded",
+        "backend": "mock",
+        "configured_backend": "mock",
+        "model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+        "configured_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+        "model_revision": "mock-1",
+        "device": null,
+        "model_loaded": true,
+        "identity_source": "instance",
+        "error_code": null,
+        "error": null,
+        "inference_calls": 2,
+        "inference_failures": 0,
+        "inference_succeeded": true,
+        "last_error": null
+      },
+      {
+        "component": "llm",
+        "kind": "mock",
+        "state": "loaded",
+        "backend": "mock",
+        "configured_backend": "mock",
+        "model_id": "mock/Qwen/Qwen2.5-1.5B-Instruct",
+        "configured_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "model_revision": null,
+        "device": null,
+        "model_loaded": true,
+        "identity_source": "instance",
+        "error_code": null,
+        "error": null,
+        "inference_calls": 1,
+        "inference_failures": 0,
+        "inference_succeeded": true,
+        "last_error": null
+      }
+    ]
+  }
+}

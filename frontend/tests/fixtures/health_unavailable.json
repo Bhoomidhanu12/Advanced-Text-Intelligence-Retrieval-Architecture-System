@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "version": "0.1.0",
+  "app": "Structure-Aware Agentic Document Intelligence System",
+  "env": "development",
+  "hardware_profile": "cpu",
+  "backend_kinds": {
+    "embedding": "unavailable",
+    "reranker": "unavailable",
+    "llm": "unavailable"
+  }
+}

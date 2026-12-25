@@ -1,0 +1,10 @@
+# Optional durable storage profile. The default application does not need this file.
+# Install only when DOCUMENT_METADATA_BACKEND=postgres and/or VECTOR_STORE_BACKEND=qdrant.
+#
+#   pip install -r requirements-storage.txt
+#
+# Pins are provisional and have not yet been validated against a live Docker stack on this host.
+-r requirements.txt
+
+psycopg[binary]==3.2.13
+qdrant-client==1.13.3

@@ -1,0 +1,28 @@
+{
+  "http_status": 200,
+  "body": {
+    "enabled": true,
+    "max_iterations": 3,
+    "max_subquestions": 5,
+    "max_retrieval_actions": 6,
+    "max_candidates_per_retrieval": 50,
+    "max_evidence_records": 20,
+    "max_generation_calls": 3,
+    "max_verify_attempts": 2,
+    "timeout_seconds": 120.0,
+    "verifier_backend": "structural",
+    "min_claim_overlap": 0.25,
+    "default_retrieval_mode": "hybrid",
+    "llm_backend": "mock",
+    "llm_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "capabilities": {
+      "decomposition": true,
+      "iterative_retrieval": true,
+      "claim_verification": true,
+      "audit_traces": true,
+      "web_search": false,
+      "unbounded_agents": false,
+      "paid_apis": false
+    }
+  }
+}

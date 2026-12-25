@@ -1,0 +1,10 @@
+{
+  "http_status": 400,
+  "body": {
+    "error": {
+      "code": "invalid_query",
+      "message": "Query must be a non-empty string",
+      "details": {}
+    }
+  }
+}

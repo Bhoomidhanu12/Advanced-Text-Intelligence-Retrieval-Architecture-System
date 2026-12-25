@@ -1,0 +1,27 @@
+{
+ "http_status": 200,
+ "body": {
+  "chunk_id": "b6c73ea621b0e8cbeafa",
+  "document_id": "25a9796a8d4b40cfaaacf9f87ee0a2b9",
+  "node_id": "e8da5223d792ca8d",
+  "parent_node_id": null,
+  "section_title": "Sec1",
+  "section_path": "Sec1",
+  "physical_page_indices": [
+   0
+  ],
+  "page_labels": [
+   null
+  ],
+  "start_physical_page_index": 0,
+  "end_physical_page_index": 0,
+  "text": "BM25 is a lexical ranking function used for keyword search.\n",
+  "text_hash": "7d1d912bf145bc89",
+  "chunk_index": 0,
+  "source_start_offset": 0,
+  "source_end_offset": 60,
+  "chunking_strategy": "section_aware_v1",
+  "chunking_config_version": "1",
+  "offsets_coordinate_system": "canonical_document_text_v1"
+ }
+}

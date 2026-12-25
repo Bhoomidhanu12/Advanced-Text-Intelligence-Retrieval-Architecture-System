@@ -1,0 +1,19 @@
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed: body.query: Field required",
+    "details": {
+      "errors": [
+        {
+          "loc": [
+            "body",
+            "query"
+          ],
+          "msg": "Field required",
+          "type": "missing"
+        }
+      ],
+      "total_errors": 1
+    }
+  }
+}

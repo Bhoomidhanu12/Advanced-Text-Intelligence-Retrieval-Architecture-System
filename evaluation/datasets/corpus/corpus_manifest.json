@@ -1,0 +1,89 @@
+{
+  "manifest_version": "m11_pilot_v1",
+  "created_at": "2026-12-16T14:25:46.286427+00:00",
+  "description": "Pilot long-document corpus for Track B/C evaluation (project-authored).",
+  "document_count": 5,
+  "corpus_hash": "1a823f14e70f01030c0813205324b363cb7eef6bddf0534370552fdf0b4ad521",
+  "documents": [
+    {
+      "doc_key": "doc01",
+      "filename": "doc01_learning_systems.pdf",
+      "domain": "IR/ML",
+      "title": "Survey of Learning Systems",
+      "page_count": 5,
+      "has_native_bookmarks": true,
+      "section_count": 5,
+      "relative_path": "pdfs/doc01_learning_systems.pdf",
+      "sha256": "7aeb3653b7a05a034a25c9df5b1af53bc6abf403b1d1c145f017365653c923fe",
+      "bytes": 5571,
+      "license": "CC0-1.0",
+      "source": "project-authored pilot corpus for M11",
+      "copyrighted_third_party": false
+    },
+    {
+      "doc_key": "doc02",
+      "filename": "doc02_climate_policy.pdf",
+      "domain": "policy",
+      "title": "Climate Policy Brief",
+      "page_count": 4,
+      "has_native_bookmarks": true,
+      "section_count": 4,
+      "relative_path": "pdfs/doc02_climate_policy.pdf",
+      "sha256": "6706152ac9ae23b73a95733fde4088bb2d4000921985d8a5b34eb7a0f60f9a97",
+      "bytes": 4308,
+      "license": "CC0-1.0",
+      "source": "project-authored pilot corpus for M11",
+      "copyrighted_third_party": false
+    },
+    {
+      "doc_key": "doc03",
+      "filename": "doc03_trade_routes.pdf",
+      "domain": "history",
+      "heading_mode": "inferred_or_flat",
+      "title": "Trade Routes of the Medieval Period",
+      "page_count": 4,
+      "has_native_bookmarks": false,
+      "section_count": 4,
+      "relative_path": "pdfs/doc03_trade_routes.pdf",
+      "sha256": "53cdb60e8f35da205526277136f75fe4f780a03e712a610782acdfde6adf244f",
+      "bytes": 3345,
+      "license": "CC0-1.0",
+      "source": "project-authored pilot corpus for M11",
+      "copyrighted_third_party": false
+    },
+    {
+      "doc_key": "doc04",
+      "filename": "doc04_treatment_brief.pdf",
+      "domain": "biomed_brief",
+      "title": "Treatment Briefing Notes",
+      "page_count": 4,
+      "has_native_bookmarks": true,
+      "section_count": 4,
+      "relative_path": "pdfs/doc04_treatment_brief.pdf",
+      "sha256": "d927ca522ecbe819714c548d00216cefe1c6dbc16e6c8e5536da1098a92a1fbb",
+      "bytes": 3964,
+      "license": "CC0-1.0",
+      "source": "project-authored pilot corpus for M11",
+      "copyrighted_third_party": false
+    },
+    {
+      "doc_key": "doc05",
+      "filename": "doc05_system_architecture.pdf",
+      "domain": "software",
+      "title": "System Architecture Overview",
+      "page_count": 5,
+      "has_native_bookmarks": true,
+      "section_count": 5,
+      "relative_path": "pdfs/doc05_system_architecture.pdf",
+      "sha256": "f3393616159ff60ea3467131929b10452a851b721b808dd87050ee1bb4efa5b6",
+      "bytes": 5482,
+      "license": "CC0-1.0",
+      "source": "project-authored pilot corpus for M11",
+      "copyrighted_third_party": false
+    }
+  ],
+  "notes": [
+    "Not SearchTome. Not Track A assets.",
+    "Gold labels must be human-authored for this corpus; do not derive gold from system outputs."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "embedding_backend_unavailable",
+    "message": "sentence-transformers is not installed; install it, or set EMBEDDING_BACKEND=mock explicitly for tests / development (mock vectors have no semantics).",
+    "details": {}
+  }
+}

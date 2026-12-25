@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+!.env.production.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# App data
+data/
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Downloaded ML weights / local model caches (never commit binaries)
+/models/
+*.gguf
+*.safetensors
+
+# Ephemeral evaluation workdirs (keep reports/fixtures/corpus)
+evaluation/results/raw/*_workdir_*/
+evaluation/results/raw/lp_*/
+backend/data/
+
+# LiteParse / OCRia model caches (never commit weights)
+.cache/liteparse/
+**/liteparse/models/
+
+# Local AI assistant configuration (can hold API keys)
+.continue/

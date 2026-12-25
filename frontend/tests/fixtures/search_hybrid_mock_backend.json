@@ -1,0 +1,118 @@
+{
+ "query": "lexical keyword search",
+ "retrieval_method": "hybrid",
+ "fusion_method": "rrf",
+ "fusion_version": "rrf_v1",
+ "rrf_k": 60,
+ "top_k": 3,
+ "bm25_top_k": 30,
+ "dense_top_k": 30,
+ "document_ids_filter": [
+  "ab06dc20f4c4436eb7ab6d149976f420"
+ ],
+ "section_path_contains": null,
+ "bm25_result_count": 1,
+ "dense_result_count": 1,
+ "bm25_duration_ms": 1.464,
+ "dense_duration_ms": 1.828,
+ "fusion_duration_ms": 0.307,
+ "search_duration_ms": 5.77,
+ "total_candidates": 2,
+ "total_results": 2,
+ "results": [
+  {
+   "chunk_id": "603b2f8894b8b0b17aa6",
+   "document_id": "ab06dc20f4c4436eb7ab6d149976f420",
+   "rank": 1,
+   "score": 0.01639344262295082,
+   "score_type": "rrf",
+   "bm25_score": null,
+   "dense_score": 0.03638182580471039,
+   "hybrid_score": 0.01639344262295082,
+   "bm25_rank": null,
+   "dense_rank": 1,
+   "contributing_retrievers": [
+    "dense"
+   ],
+   "text": "Methods\nDense retrieval embeds text into vectors for cosine similarity.\n",
+   "section_title": "Page 2",
+   "section_path": "Page 2",
+   "physical_page_indices": [
+    1
+   ],
+   "page_labels": [
+    null
+   ],
+   "start_physical_page_index": 1,
+   "end_physical_page_index": 1,
+   "node_id": "2ad73ce1b9a8c933",
+   "parent_node_id": null,
+   "chunk_index": 0,
+   "text_hash": "dd64c61b9060ed9a",
+   "retrieval_method": "hybrid",
+   "source_start_offset": 74,
+   "source_end_offset": 146,
+   "rerank_score": null,
+   "rerank_rank": null,
+   "reranker_model": null
+  },
+  {
+   "chunk_id": "f837444ab62203ec917e",
+   "document_id": "ab06dc20f4c4436eb7ab6d149976f420",
+   "rank": 2,
+   "score": 0.01639344262295082,
+   "score_type": "rrf",
+   "bm25_score": 0.0,
+   "dense_score": null,
+   "hybrid_score": 0.01639344262295082,
+   "bm25_rank": 1,
+   "dense_rank": null,
+   "contributing_retrievers": [
+    "bm25"
+   ],
+   "text": "Introduction\nBM25 is a lexical ranking function used for keyword search.\n",
+   "section_title": "Page 1",
+   "section_path": "Page 1",
+   "physical_page_indices": [
+    0
+   ],
+   "page_labels": [
+    null
+   ],
+   "start_physical_page_index": 0,
+   "end_physical_page_index": 0,
+   "node_id": "e18f6048ac87b72d",
+   "parent_node_id": null,
+   "chunk_index": 0,
+   "text_hash": "2ee132babc9dcddc",
+   "retrieval_method": "hybrid",
+   "source_start_offset": 0,
+   "source_end_offset": 73,
+   "rerank_score": null,
+   "rerank_rank": null,
+   "reranker_model": null
+  }
+ ],
+ "warnings": [],
+ "backends": [
+  {
+   "component": "embedding",
+   "kind": "mock",
+   "state": "loaded",
+   "backend": "mock",
+   "configured_backend": "mock",
+   "model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+   "configured_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+   "model_revision": "mock-1",
+   "device": null,
+   "model_loaded": true,
+   "identity_source": "instance",
+   "error_code": null,
+   "error": null,
+   "inference_calls": 3,
+   "inference_failures": 0,
+   "inference_succeeded": true,
+   "last_error": null
+  }
+ ]
+}

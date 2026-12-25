@@ -1,0 +1,24 @@
+{
+ "chunk_id": "f837444ab62203ec917e",
+ "document_id": "ab06dc20f4c4436eb7ab6d149976f420",
+ "node_id": "e18f6048ac87b72d",
+ "parent_node_id": null,
+ "section_title": "Page 1",
+ "section_path": "Page 1",
+ "physical_page_indices": [
+  0
+ ],
+ "page_labels": [
+  null
+ ],
+ "start_physical_page_index": 0,
+ "end_physical_page_index": 0,
+ "text": "Introduction\nBM25 is a lexical ranking function used for keyword search.\n",
+ "text_hash": "2ee132babc9dcddc",
+ "chunk_index": 0,
+ "source_start_offset": 0,
+ "source_end_offset": 73,
+ "chunking_strategy": "section_aware_v1",
+ "chunking_config_version": "1",
+ "offsets_coordinate_system": "canonical_document_text_v1"
+}

@@ -1,0 +1,33 @@
+{
+  "dataset_id": "pilot_questions_v1",
+  "dev": [
+    "q_pilot_001",
+    "q_pilot_002",
+    "q_pilot_005",
+    "q_pilot_006",
+    "q_pilot_008",
+    "q_pilot_011",
+    "q_pilot_013",
+    "q_pilot_014",
+    "q_pilot_019",
+    "q_pilot_020",
+    "q_pilot_021",
+    "q_pilot_022",
+    "q_pilot_025"
+  ],
+  "test": [
+    "q_pilot_003",
+    "q_pilot_004",
+    "q_pilot_007",
+    "q_pilot_009",
+    "q_pilot_010",
+    "q_pilot_012",
+    "q_pilot_015",
+    "q_pilot_016",
+    "q_pilot_017",
+    "q_pilot_018",
+    "q_pilot_023",
+    "q_pilot_024"
+  ],
+  "near_duplicate_policy": "No near-duplicate pairs across splits in this pilot."
+}

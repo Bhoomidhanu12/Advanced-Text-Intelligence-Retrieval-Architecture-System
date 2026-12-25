@@ -1,0 +1,174 @@
+{
+ "http_status": 200,
+ "body": {
+  "question": "FAKE_EVIDENCE_ID lexical",
+  "answer": "Unable to produce a grounded answer: no claims were supported by validated evidence citations.",
+  "status": "insufficient_evidence",
+  "claims": [],
+  "citations": [],
+  "evidence_ids": [],
+  "evidence": [
+   {
+    "evidence_id": "d9b78f22dc9b360e4f27",
+    "document_id": "25a9796a8d4b40cfaaacf9f87ee0a2b9",
+    "chunk_id": "b6c73ea621b0e8cbeafa",
+    "node_id": "e8da5223d792ca8d",
+    "section_title": "Sec1",
+    "section_path": "Sec1",
+    "source_text": "BM25 is a lexical ranking function used for keyword search.\n",
+    "physical_page_indices": [
+     0
+    ],
+    "page_labels": [
+     null
+    ],
+    "start_physical_page_index": 0,
+    "end_physical_page_index": 0,
+    "source_start_offset": 0,
+    "source_end_offset": 60,
+    "text_hash": "7d1d912bf145bc89",
+    "extraction_mode": "chunk",
+    "retrieval_method": "rerank",
+    "bm25_rank": 1,
+    "dense_rank": 1,
+    "bm25_score": 0.7961187949946881,
+    "dense_score": 0.26121020317077637,
+    "hybrid_score": 0.03278688524590164,
+    "rerank_score": 0.2500003869685165,
+    "rerank_rank": 1,
+    "contributing_retrievers": [
+     "bm25",
+     "dense"
+    ],
+    "validation_status": "valid_with_warnings",
+    "warnings": [
+     "Printed page labels unavailable"
+    ],
+    "query": "FAKE_EVIDENCE_ID lexical",
+    "created_at": "2026-12-20T08:18:26.805763Z",
+    "updated_at": "2026-12-20T08:18:26.893533Z",
+    "stale": false
+   },
+   {
+    "evidence_id": "b8f3faa1cc74f2f36d22",
+    "document_id": "25a9796a8d4b40cfaaacf9f87ee0a2b9",
+    "chunk_id": "cbbd4caaf50e103eef20",
+    "node_id": "2e2fababc7a16220",
+    "section_title": "Sec3",
+    "section_path": "Sec3",
+    "source_text": "conflict_marker_a says the limit is ten.\n",
+    "physical_page_indices": [
+     2
+    ],
+    "page_labels": [
+     null
+    ],
+    "start_physical_page_index": 2,
+    "end_physical_page_index": 2,
+    "source_start_offset": 126,
+    "source_end_offset": 167,
+    "text_hash": "a5c3b78e808e4ec3",
+    "extraction_mode": "chunk",
+    "retrieval_method": "rerank",
+    "bm25_rank": null,
+    "dense_rank": 2,
+    "bm25_score": null,
+    "dense_score": 0.052663832902908325,
+    "hybrid_score": 0.016129032258064516,
+    "rerank_score": 2.614758170530687e-07,
+    "rerank_rank": 2,
+    "contributing_retrievers": [
+     "dense"
+    ],
+    "validation_status": "valid_with_warnings",
+    "warnings": [
+     "Printed page labels unavailable"
+    ],
+    "query": "FAKE_EVIDENCE_ID lexical",
+    "created_at": "2026-12-20T08:18:26.898736Z",
+    "updated_at": "2026-12-20T08:18:26.898736Z",
+    "stale": false
+   }
+  ],
+  "retrieval_mode": "rerank",
+  "generation_backend": "mock",
+  "generation_model": "mock/Qwen/Qwen2.5-1.5B-Instruct",
+  "retrieval_duration_ms": 3.35,
+  "evidence_duration_ms": 18.118,
+  "generation_duration_ms": 0.029,
+  "validation_duration_ms": 0.009,
+  "total_duration_ms": 18.179,
+  "warnings": [
+   "One or more evidence records have validation warnings",
+   "Rejected unknown/invalid evidence_id: FAKE_EVIDENCE_ID",
+   "Rejected claim evidence_id: FAKE_EVIDENCE_ID",
+   "Removed unsupported claim: Unsupported invented claim.",
+   "All claims unsupported after citation enforcement; abstaining"
+  ],
+  "metadata": {
+   "evidence_valid_count": 0,
+   "evidence_valid_with_warnings_count": 2,
+   "evidence_invalid_count": 0,
+   "llm_invoked": true
+  },
+  "backends": [
+   {
+    "component": "embedding",
+    "kind": "mock",
+    "state": "loaded",
+    "backend": "mock",
+    "configured_backend": "mock",
+    "model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+    "configured_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "mock-1",
+    "device": null,
+    "model_loaded": true,
+    "identity_source": "instance",
+    "error_code": null,
+    "error": null,
+    "inference_calls": 4,
+    "inference_failures": 0,
+    "inference_succeeded": true,
+    "last_error": null
+   },
+   {
+    "component": "reranker",
+    "kind": "mock",
+    "state": "loaded",
+    "backend": "mock",
+    "configured_backend": "mock",
+    "model_id": "mock/cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "configured_model_id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "model_revision": null,
+    "device": null,
+    "model_loaded": true,
+    "identity_source": "instance",
+    "error_code": null,
+    "error": null,
+    "inference_calls": 2,
+    "inference_failures": 0,
+    "inference_succeeded": true,
+    "last_error": null
+   },
+   {
+    "component": "llm",
+    "kind": "mock",
+    "state": "loaded",
+    "backend": "mock",
+    "configured_backend": "mock",
+    "model_id": "mock/Qwen/Qwen2.5-1.5B-Instruct",
+    "configured_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": null,
+    "device": null,
+    "model_loaded": true,
+    "identity_source": "instance",
+    "error_code": null,
+    "error": null,
+    "inference_calls": 3,
+    "inference_failures": 0,
+    "inference_succeeded": true,
+    "last_error": null
+   }
+  ]
+ }
+}

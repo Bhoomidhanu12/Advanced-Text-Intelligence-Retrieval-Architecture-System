@@ -1,0 +1,40 @@
+# Local durable-storage services for development.
+# The FastAPI app stays on the host. Defaults remain filesystem + NumPy until you opt in.
+#
+#   docker compose up -d
+#   set DOCUMENT_METADATA_BACKEND=postgres
+#   set DATABASE_URL=postgresql://stair:stair@127.0.0.1:5433/stair
+#   set VECTOR_STORE_BACKEND=qdrant
+#   set QDRANT_URL=http://127.0.0.1:6333
+#
+# Search uses NumPy unless VECTOR_STORE_BACKEND=qdrant. NumPy remains the default baseline.
+
+services:
+  postgres:
+    image: postgres:16.6
+    environment:
+      POSTGRES_USER: stair
+      POSTGRES_PASSWORD: stair
+      POSTGRES_DB: stair
+    ports:
+      # Host 5433 avoids the Windows Cursor bind on 127.0.0.1:5432. Container port stays 5432.
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - stair_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U stair -d stair"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  qdrant:
+    image: qdrant/qdrant:v1.13.2
+    ports:
+      - "127.0.0.1:6333:6333"
+      - "127.0.0.1:6334:6334"
+    volumes:
+      - stair_qdrant:/qdrant/storage
+
+volumes:
+  stair_pg:
+  stair_qdrant:

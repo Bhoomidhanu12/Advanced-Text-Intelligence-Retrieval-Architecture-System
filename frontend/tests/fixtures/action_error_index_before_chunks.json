@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "chunks_not_found",
+    "message": "Chunks not found; run chunk generation first",
+    "details": {}
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "document_id": "0645f7f4f0c747a1ad388d384888dc81",
+  "chunking_strategy": "section_aware_v1",
+  "chunking_config_version": "1",
+  "max_chars": 1200,
+  "overlap": 150,
+  "chunk_count": 1,
+  "warnings": [],
+  "chunks": [
+    {
+      "chunk_id": "3820ca8310972da30ad5",
+      "document_id": "0645f7f4f0c747a1ad388d384888dc81",
+      "node_id": "f20e6c4a775a7be9",
+      "parent_node_id": null,
+      "section_title": "Methods",
+      "section_path": "Methods",
+      "physical_page_indices": [
+        0
+      ],
+      "page_labels": [
+        null
+      ],
+      "start_physical_page_index": 0,
+      "end_physical_page_index": 0,
+      "text": "Gradient descent minimizes the loss function.\n",
+      "text_hash": "2f4f3aa7ee87d4a2",
+      "chunk_index": 0,
+      "source_start_offset": 0,
+      "source_end_offset": 46,
+      "chunking_strategy": "section_aware_v1",
+      "chunking_config_version": "1",
+      "offsets_coordinate_system": "canonical_document_text_v1"
+    }
+  ],
+  "source_sha256": "628a9925e5ad1a28df79496dffb0d6d385f4878c68a3d0a535e2f009df06df85"
+}

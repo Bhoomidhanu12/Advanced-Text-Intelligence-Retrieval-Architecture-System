@@ -1,0 +1,61 @@
+{
+ "query": "lexical keyword search",
+ "query_tokens": [
+  "lexical",
+  "keyword",
+  "search"
+ ],
+ "retrieval_method": "bm25",
+ "index_schema_version": "bm25_index_v1",
+ "tokenizer_version": "tokenizer_v1",
+ "bm25_k1": 1.5,
+ "bm25_b": 0.75,
+ "embedding_model_id": null,
+ "embedding_dimension": null,
+ "similarity_metric": null,
+ "top_k": 3,
+ "min_score": null,
+ "document_ids_filter": [],
+ "section_path_contains": null,
+ "total_candidates": 2,
+ "total_results": 1,
+ "search_duration_ms": 0.393,
+ "results": [
+  {
+   "chunk_id": "f837444ab62203ec917e",
+   "document_id": "ab06dc20f4c4436eb7ab6d149976f420",
+   "rank": 1,
+   "score": 0.0,
+   "score_type": "bm25",
+   "bm25_score": 0.0,
+   "dense_score": null,
+   "hybrid_score": null,
+   "bm25_rank": null,
+   "dense_rank": null,
+   "contributing_retrievers": [],
+   "text": "Introduction\nBM25 is a lexical ranking function used for keyword search.\n",
+   "section_title": "Page 1",
+   "section_path": "Page 1",
+   "physical_page_indices": [
+    0
+   ],
+   "page_labels": [
+    null
+   ],
+   "start_physical_page_index": 0,
+   "end_physical_page_index": 0,
+   "node_id": "e18f6048ac87b72d",
+   "parent_node_id": null,
+   "chunk_index": 0,
+   "text_hash": "2ee132babc9dcddc",
+   "retrieval_method": "bm25",
+   "source_start_offset": null,
+   "source_end_offset": null,
+   "rerank_score": null,
+   "rerank_rank": null,
+   "reranker_model": null
+  }
+ ],
+ "warnings": [],
+ "backends": []
+}

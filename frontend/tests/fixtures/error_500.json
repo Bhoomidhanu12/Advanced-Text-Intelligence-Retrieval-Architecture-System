@@ -1,0 +1,9 @@
+{
+  "error": {
+    "code": "internal_error",
+    "message": "An unexpected error occurred. Reference the request_id when reporting it.",
+    "details": {
+      "request_id": "d8afd014624c46938d8c30035efe5510"
+    }
+  }
+}

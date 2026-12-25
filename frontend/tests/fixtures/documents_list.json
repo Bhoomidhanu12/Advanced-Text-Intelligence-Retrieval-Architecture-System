@@ -1,0 +1,265 @@
+{
+  "documents": [
+    {
+      "document_id": "61db3df5a46143d2a6f026516e8f8821",
+      "original_filename": "B.pdf",
+      "size_bytes": 1001,
+      "status": "ready",
+      "created_at": "2026-12-18T11:28:51.909593Z",
+      "page_count": 1,
+      "error_message": null,
+      "parse_status": "parsed",
+      "structure_confidence": "high",
+      "chunk_status": null,
+      "chunk_count": null,
+      "index_status": null,
+      "indexed_chunk_count": null,
+      "dense_index_status": null,
+      "dense_indexed_chunk_count": null,
+      "pipeline": {
+        "parse": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "parsed",
+          "count": null,
+          "artifact_checked": true,
+          "note": null
+        },
+        "chunks": {
+          "state": "not_run",
+          "source": "metadata",
+          "recorded_status": null,
+          "count": null,
+          "artifact_checked": false,
+          "note": null
+        },
+        "bm25": {
+          "state": "not_run",
+          "source": "metadata",
+          "recorded_status": null,
+          "count": null,
+          "artifact_checked": false,
+          "note": null
+        },
+        "dense": {
+          "state": "not_run",
+          "source": "metadata",
+          "recorded_status": null,
+          "count": null,
+          "artifact_checked": false,
+          "note": null
+        },
+        "note": "Derived from stored metadata plus a file-existence check; no models are loaded and no index freshness is computed. 'recorded' is not a guarantee that search will succeed."
+      }
+    },
+    {
+      "document_id": "90582da006b64a6a817bb386f19e05eb",
+      "original_filename": "A.pdf",
+      "size_bytes": 1001,
+      "status": "ready",
+      "created_at": "2026-12-18T11:28:51.869825Z",
+      "page_count": 1,
+      "error_message": null,
+      "parse_status": null,
+      "structure_confidence": null,
+      "chunk_status": null,
+      "chunk_count": null,
+      "index_status": null,
+      "indexed_chunk_count": null,
+      "dense_index_status": null,
+      "dense_indexed_chunk_count": null,
+      "pipeline": {
+        "parse": {
+          "state": "not_run",
+          "source": "metadata",
+          "recorded_status": null,
+          "count": null,
+          "artifact_checked": false,
+          "note": null
+        },
+        "chunks": {
+          "state": "not_run",
+          "source": "metadata",
+          "recorded_status": null,
+          "count": null,
+          "artifact_checked": false,
+          "note": null
+        },
+        "bm25": {
+          "state": "not_run",
+          "source": "metadata",
+          "recorded_status": null,
+          "count": null,
+          "artifact_checked": false,
+          "note": null
+        },
+        "dense": {
+          "state": "not_run",
+          "source": "metadata",
+          "recorded_status": null,
+          "count": null,
+          "artifact_checked": false,
+          "note": null
+        },
+        "note": "Derived from stored metadata plus a file-existence check; no models are loaded and no index freshness is computed. 'recorded' is not a guarantee that search will succeed."
+      }
+    },
+    {
+      "document_id": "b6c7b1c48b24491094561d3beb3b4fd8",
+      "original_filename": "D.pdf",
+      "size_bytes": 1001,
+      "status": "ready",
+      "created_at": "2026-12-18T11:28:51.986041Z",
+      "page_count": 1,
+      "error_message": null,
+      "parse_status": "parsed",
+      "structure_confidence": "high",
+      "chunk_status": "chunked",
+      "chunk_count": 1,
+      "index_status": "indexed",
+      "indexed_chunk_count": 1,
+      "dense_index_status": "indexed",
+      "dense_indexed_chunk_count": 1,
+      "pipeline": {
+        "parse": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "parsed",
+          "count": null,
+          "artifact_checked": true,
+          "note": null
+        },
+        "chunks": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "chunked",
+          "count": 1,
+          "artifact_checked": true,
+          "note": null
+        },
+        "bm25": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "indexed",
+          "count": 1,
+          "artifact_checked": true,
+          "note": null
+        },
+        "dense": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "indexed",
+          "count": 1,
+          "artifact_checked": true,
+          "note": null
+        },
+        "note": "Derived from stored metadata plus a file-existence check; no models are loaded and no index freshness is computed. 'recorded' is not a guarantee that search will succeed."
+      }
+    },
+    {
+      "document_id": "c530912b71fd4b6880385e5f22d3f430",
+      "original_filename": "E.pdf",
+      "size_bytes": 1001,
+      "status": "ready",
+      "created_at": "2026-12-18T11:28:52.018729Z",
+      "page_count": 1,
+      "error_message": null,
+      "parse_status": "parsed",
+      "structure_confidence": "high",
+      "chunk_status": "chunked",
+      "chunk_count": 1,
+      "index_status": "indexed",
+      "indexed_chunk_count": 1,
+      "dense_index_status": "indexed",
+      "dense_indexed_chunk_count": 1,
+      "pipeline": {
+        "parse": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "parsed",
+          "count": null,
+          "artifact_checked": true,
+          "note": null
+        },
+        "chunks": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "chunked",
+          "count": 1,
+          "artifact_checked": true,
+          "note": null
+        },
+        "bm25": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "indexed",
+          "count": 1,
+          "artifact_checked": true,
+          "note": null
+        },
+        "dense": {
+          "state": "missing_artifact",
+          "source": "metadata+artifact_check",
+          "recorded_status": "indexed",
+          "count": 1,
+          "artifact_checked": true,
+          "note": "Completion is recorded but the artifact file is missing."
+        },
+        "note": "Derived from stored metadata plus a file-existence check; no models are loaded and no index freshness is computed. 'recorded' is not a guarantee that search will succeed."
+      }
+    },
+    {
+      "document_id": "fcf7893b00c149e184f65c77df4258fc",
+      "original_filename": "C.pdf",
+      "size_bytes": 1001,
+      "status": "ready",
+      "created_at": "2026-12-18T11:28:51.949615Z",
+      "page_count": 1,
+      "error_message": null,
+      "parse_status": "parsed",
+      "structure_confidence": "high",
+      "chunk_status": "chunked",
+      "chunk_count": 1,
+      "index_status": "indexed",
+      "indexed_chunk_count": 1,
+      "dense_index_status": null,
+      "dense_indexed_chunk_count": null,
+      "pipeline": {
+        "parse": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "parsed",
+          "count": null,
+          "artifact_checked": true,
+          "note": null
+        },
+        "chunks": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "chunked",
+          "count": 1,
+          "artifact_checked": true,
+          "note": null
+        },
+        "bm25": {
+          "state": "recorded",
+          "source": "metadata+artifact_check",
+          "recorded_status": "indexed",
+          "count": 1,
+          "artifact_checked": true,
+          "note": null
+        },
+        "dense": {
+          "state": "not_run",
+          "source": "metadata",
+          "recorded_status": null,
+          "count": null,
+          "artifact_checked": false,
+          "note": null
+        },
+        "note": "Derived from stored metadata plus a file-existence check; no models are loaded and no index freshness is computed. 'recorded' is not a guarantee that search will succeed."
+      }
+    }
+  ],
+  "count": 5
+}

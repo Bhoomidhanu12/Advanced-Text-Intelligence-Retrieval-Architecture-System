@@ -1,0 +1,32 @@
+{
+  "document_id": "0645f7f4f0c747a1ad388d384888dc81",
+  "indexed": true,
+  "chunk_count": 1,
+  "index_schema_version": "dense_index_v1",
+  "embedding_model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dimension": 32,
+  "build_duration_ms": 10.975,
+  "warnings": [],
+  "stale": false,
+  "backends": [
+    {
+      "component": "embedding",
+      "kind": "mock",
+      "state": "loaded",
+      "backend": "mock",
+      "configured_backend": "mock",
+      "model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+      "configured_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "model_revision": "mock-1",
+      "device": null,
+      "model_loaded": true,
+      "identity_source": "instance",
+      "error_code": null,
+      "error": null,
+      "inference_calls": 1,
+      "inference_failures": 0,
+      "inference_succeeded": true,
+      "last_error": null
+    }
+  ]
+}

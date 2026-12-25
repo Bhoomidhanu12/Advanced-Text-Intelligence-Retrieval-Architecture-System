@@ -1,0 +1,134 @@
+{
+ "query": "lexical keyword search",
+ "retrieval_method": "rerank",
+ "candidate_mode": "hybrid",
+ "rerank_version": "cross_encoder_v1",
+ "reranker_model": "mock/cross-encoder/ms-marco-MiniLM-L-6-v2",
+ "reranker_backend": "mock",
+ "top_k": 3,
+ "candidate_top_k": 30,
+ "candidate_count": 2,
+ "total_results": 2,
+ "document_ids_filter": [
+  "ab06dc20f4c4436eb7ab6d149976f420"
+ ],
+ "section_path_contains": null,
+ "hybrid_duration_ms": 7.471,
+ "rerank_duration_ms": 0.386,
+ "search_duration_ms": 7.922,
+ "results": [
+  {
+   "chunk_id": "f837444ab62203ec917e",
+   "document_id": "ab06dc20f4c4436eb7ab6d149976f420",
+   "rank": 1,
+   "score": 1.0000001624668933,
+   "score_type": "cross_encoder",
+   "bm25_score": 0.0,
+   "dense_score": null,
+   "hybrid_score": 0.01639344262295082,
+   "bm25_rank": 1,
+   "dense_rank": null,
+   "contributing_retrievers": [
+    "bm25"
+   ],
+   "text": "Introduction\nBM25 is a lexical ranking function used for keyword search.\n",
+   "section_title": "Page 1",
+   "section_path": "Page 1",
+   "physical_page_indices": [
+    0
+   ],
+   "page_labels": [
+    null
+   ],
+   "start_physical_page_index": 0,
+   "end_physical_page_index": 0,
+   "node_id": "e18f6048ac87b72d",
+   "parent_node_id": null,
+   "chunk_index": 0,
+   "text_hash": "2ee132babc9dcddc",
+   "retrieval_method": "rerank",
+   "source_start_offset": 0,
+   "source_end_offset": 73,
+   "rerank_score": 1.0000001624668933,
+   "rerank_rank": 1,
+   "reranker_model": "mock/cross-encoder/ms-marco-MiniLM-L-6-v2"
+  },
+  {
+   "chunk_id": "603b2f8894b8b0b17aa6",
+   "document_id": "ab06dc20f4c4436eb7ab6d149976f420",
+   "rank": 2,
+   "score": 4.340287705677015e-07,
+   "score_type": "cross_encoder",
+   "bm25_score": null,
+   "dense_score": 0.03638182580471039,
+   "hybrid_score": 0.01639344262295082,
+   "bm25_rank": null,
+   "dense_rank": 1,
+   "contributing_retrievers": [
+    "dense"
+   ],
+   "text": "Methods\nDense retrieval embeds text into vectors for cosine similarity.\n",
+   "section_title": "Page 2",
+   "section_path": "Page 2",
+   "physical_page_indices": [
+    1
+   ],
+   "page_labels": [
+    null
+   ],
+   "start_physical_page_index": 1,
+   "end_physical_page_index": 1,
+   "node_id": "2ad73ce1b9a8c933",
+   "parent_node_id": null,
+   "chunk_index": 0,
+   "text_hash": "dd64c61b9060ed9a",
+   "retrieval_method": "rerank",
+   "source_start_offset": 74,
+   "source_end_offset": 146,
+   "rerank_score": 4.340287705677015e-07,
+   "rerank_rank": 2,
+   "reranker_model": "mock/cross-encoder/ms-marco-MiniLM-L-6-v2"
+  }
+ ],
+ "warnings": [],
+ "backends": [
+  {
+   "component": "embedding",
+   "kind": "mock",
+   "state": "loaded",
+   "backend": "mock",
+   "configured_backend": "mock",
+   "model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+   "configured_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+   "model_revision": "mock-1",
+   "device": null,
+   "model_loaded": true,
+   "identity_source": "instance",
+   "error_code": null,
+   "error": null,
+   "inference_calls": 4,
+   "inference_failures": 0,
+   "inference_succeeded": true,
+   "last_error": null
+  },
+  {
+   "component": "reranker",
+   "kind": "mock",
+   "state": "loaded",
+   "backend": "mock",
+   "configured_backend": "mock",
+   "model_id": "mock/cross-encoder/ms-marco-MiniLM-L-6-v2",
+   "configured_model_id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+   "model_revision": null,
+   "device": null,
+   "model_loaded": true,
+   "identity_source": "instance",
+   "error_code": null,
+   "error": null,
+   "inference_calls": 1,
+   "inference_failures": 0,
+   "inference_succeeded": true,
+   "last_error": null
+  }
+ ]
+}

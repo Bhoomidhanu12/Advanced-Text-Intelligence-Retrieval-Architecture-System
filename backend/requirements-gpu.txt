@@ -1,0 +1,29 @@
+# STAIR backend: real-model profile (sentence-transformers MiniLM, CrossEncoder, Qwen2.5-1.5B-Instruct).
+# Target: free Kaggle / Colab T4. Local CPU installs are possible but slow; no paid service is required.
+#
+#   pip install -r requirements-gpu.txt
+#
+# torch is deliberately NOT pinned here. Kaggle and Colab images already ship a CUDA build of torch;
+# reinstalling it can break the driver match. Install torch yourself only on a bare machine:
+#   CPU : pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   CUDA: pick the wheel for your driver at https://pytorch.org/get-started/locally/
+# Record the torch you actually used (the evaluation runners store package versions).
+#
+# STATUS (read before relying on this file):
+# - Resolves: these pins resolve and import in a clean CPU virtual environment (see
+#   docs/audit/STAIR_FINAL_COMPLETION_MATRIX.md, D2).
+# - Historical GPU execution: the same two package versions (transformers 5.20.2,
+#   sentence-transformers 5.7.0) were seen running real MiniLM, CrossEncoder and Qwen on a Kaggle T4
+#   with Python 3.13.16 and torch 2.11.0+cu130 on 2026-12-18, in an interactive notebook on an older
+#   snapshot of this project. That notebook installed unpinned ranges, not this file.
+# - NOT yet validated: this file as written (including the exact pins from `-r requirements.txt`,
+#   which can replace numpy/pydantic preinstalled on Kaggle/Colab) on Python 3.13, or against the
+#   current commit.
+# - Pending: a committed, reproducible GPU run on current HEAD. Do not read this file as real-model
+#   validation. See docs/ENVIRONMENT.md and the completion matrix, "Real-model evidence".
+-r requirements.txt
+
+transformers==5.20.2
+sentence-transformers==5.7.0
+# huggingface-hub is installed as a dependency of transformers; it is needed to pin exact model
+# revisions (settings *_MODEL_REVISION). Do not pin it separately here.

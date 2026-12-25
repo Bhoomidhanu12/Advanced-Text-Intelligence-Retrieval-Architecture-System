@@ -1,0 +1,6 @@
+# Backend tests and tooling. Install on top of the runtime profile:
+#   pip install -r requirements-dev.txt
+-r requirements.txt
+
+pytest==9.2.0
+httpx==0.29.0  # FastAPI TestClient

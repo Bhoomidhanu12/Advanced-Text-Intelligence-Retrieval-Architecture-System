@@ -1,0 +1,36 @@
+# Paper-faithful defaults from arXiv:2609.03874 §5.2
+# Do not silently substitute another base model.
+
+track: A
+reproduction_mode: blocked_pending_official_searchtome
+
+base_model_id: mistralai/Mistral-7B-Instruct-v0.2
+base_model_revision: null  # paper does not pin; record actual revision at train time
+tokenizer_revision: null
+
+lora:
+  r: 16
+  alpha: 32
+  # target_modules: not specified in paper — must be documented if chosen
+  dropout: null
+
+training:
+  max_epochs: 200
+  early_stopping_patience: 20
+  early_stopping_metric: recall@1_dev
+  max_input_tokens_stair: 14000
+  max_input_tokens_dsi: 512
+  max_output_tokens: 64
+  learning_rate: null  # unspecified in paper
+  batch_size: null     # unspecified in paper
+  seed: 42
+
+decoding:
+  constrained: true
+  mechanism: token_prefix_trie
+  max_new_tokens: 64
+
+data:
+  require_official_searchtome: true
+  allow_fixture_only_dry_run: true
+  fixture_path: track_a/data/fixtures/mini_book_v1.json

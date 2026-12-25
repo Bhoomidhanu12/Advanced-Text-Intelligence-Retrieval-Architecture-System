@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "invalid_chunk_config",
+    "message": "overlap must be >= 0 and < max_chars",
+    "details": {}
+  }
+}

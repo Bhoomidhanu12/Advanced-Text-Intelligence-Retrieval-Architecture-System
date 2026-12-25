@@ -1,0 +1,167 @@
+{
+ "http_status": 200,
+ "body": {
+  "question": "lexical keyword search",
+  "answer": "Based on the evidence: BM25 is a lexical ranking function used for keyword search.",
+  "status": "answered",
+  "claims": [
+   {
+    "claim_id": "c1",
+    "claim_text": "BM25 is a lexical ranking function used for keyword search.",
+    "supporting_evidence_ids": [
+     "d9b78f22dc9b360e4f27"
+    ],
+    "citation_ids": [
+     "7e4e4be5b946e060d726"
+    ],
+    "support_status": "supported"
+   }
+  ],
+  "citations": [
+   {
+    "citation_id": "7e4e4be5b946e060d726",
+    "evidence_id": "d9b78f22dc9b360e4f27",
+    "document_id": "25a9796a8d4b40cfaaacf9f87ee0a2b9",
+    "chunk_id": "b6c73ea621b0e8cbeafa",
+    "section_title": "Sec1",
+    "section_path": "Sec1",
+    "physical_page_indices": [
+     0
+    ],
+    "page_labels": [
+     null
+    ],
+    "source_start_offset": 0,
+    "source_end_offset": 60,
+    "display_label": "handbook.pdf \u2014 Sec1 \u2014 physical p. 0",
+    "validation_status": "valid_with_warnings",
+    "warnings": [],
+    "created_at": "2026-12-20T08:18:26.808759Z",
+    "updated_at": "2026-12-20T08:18:26.808759Z",
+    "stale": false
+   }
+  ],
+  "evidence_ids": [
+   "d9b78f22dc9b360e4f27"
+  ],
+  "evidence": [
+   {
+    "evidence_id": "d9b78f22dc9b360e4f27",
+    "document_id": "25a9796a8d4b40cfaaacf9f87ee0a2b9",
+    "chunk_id": "b6c73ea621b0e8cbeafa",
+    "node_id": "e8da5223d792ca8d",
+    "section_title": "Sec1",
+    "section_path": "Sec1",
+    "source_text": "BM25 is a lexical ranking function used for keyword search.\n",
+    "physical_page_indices": [
+     0
+    ],
+    "page_labels": [
+     null
+    ],
+    "start_physical_page_index": 0,
+    "end_physical_page_index": 0,
+    "source_start_offset": 0,
+    "source_end_offset": 60,
+    "text_hash": "7d1d912bf145bc89",
+    "extraction_mode": "chunk",
+    "retrieval_method": "rerank",
+    "bm25_rank": 1,
+    "dense_rank": 2,
+    "bm25_score": 2.388356384984064,
+    "dense_score": 0.08185987174510956,
+    "hybrid_score": 0.03252247488101534,
+    "rerank_score": 1.0000008373078606,
+    "rerank_rank": 1,
+    "contributing_retrievers": [
+     "bm25",
+     "dense"
+    ],
+    "validation_status": "valid_with_warnings",
+    "warnings": [
+     "Printed page labels unavailable"
+    ],
+    "query": "lexical keyword search",
+    "created_at": "2026-12-20T08:18:26.805763Z",
+    "updated_at": "2026-12-20T08:18:26.805763Z",
+    "stale": false
+   }
+  ],
+  "retrieval_mode": "rerank",
+  "generation_backend": "mock",
+  "generation_model": "mock/Qwen/Qwen2.5-1.5B-Instruct",
+  "retrieval_duration_ms": 4.757,
+  "evidence_duration_ms": 16.508,
+  "generation_duration_ms": 0.035,
+  "validation_duration_ms": 0.02,
+  "total_duration_ms": 16.607,
+  "warnings": [
+   "One or more evidence records have validation warnings"
+  ],
+  "metadata": {
+   "evidence_valid_count": 0,
+   "evidence_valid_with_warnings_count": 2,
+   "evidence_invalid_count": 0,
+   "llm_invoked": true
+  },
+  "backends": [
+   {
+    "component": "embedding",
+    "kind": "mock",
+    "state": "loaded",
+    "backend": "mock",
+    "configured_backend": "mock",
+    "model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+    "configured_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "mock-1",
+    "device": null,
+    "model_loaded": true,
+    "identity_source": "instance",
+    "error_code": null,
+    "error": null,
+    "inference_calls": 2,
+    "inference_failures": 0,
+    "inference_succeeded": true,
+    "last_error": null
+   },
+   {
+    "component": "reranker",
+    "kind": "mock",
+    "state": "loaded",
+    "backend": "mock",
+    "configured_backend": "mock",
+    "model_id": "mock/cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "configured_model_id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "model_revision": null,
+    "device": null,
+    "model_loaded": true,
+    "identity_source": "instance",
+    "error_code": null,
+    "error": null,
+    "inference_calls": 1,
+    "inference_failures": 0,
+    "inference_succeeded": true,
+    "last_error": null
+   },
+   {
+    "component": "llm",
+    "kind": "mock",
+    "state": "loaded",
+    "backend": "mock",
+    "configured_backend": "mock",
+    "model_id": "mock/Qwen/Qwen2.5-1.5B-Instruct",
+    "configured_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": null,
+    "device": null,
+    "model_loaded": true,
+    "identity_source": "instance",
+    "error_code": null,
+    "error": null,
+    "inference_calls": 1,
+    "inference_failures": 0,
+    "inference_succeeded": true,
+    "last_error": null
+   }
+  ]
+ }
+}

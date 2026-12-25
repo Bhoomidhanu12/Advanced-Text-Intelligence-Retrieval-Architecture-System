@@ -1,0 +1,10 @@
+{
+ "http_status": 403,
+ "body": {
+  "error": {
+   "code": "reranker_disabled",
+   "message": "Reranking is disabled (RERANKER_ENABLED=false).",
+   "details": {}
+  }
+ }
+}

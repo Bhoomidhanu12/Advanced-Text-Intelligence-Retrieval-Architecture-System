@@ -1,0 +1,43 @@
+{
+ "http_status": 200,
+ "body": {
+  "evidence_id": "d9b78f22dc9b360e4f27",
+  "document_id": "25a9796a8d4b40cfaaacf9f87ee0a2b9",
+  "chunk_id": "b6c73ea621b0e8cbeafa",
+  "node_id": "e8da5223d792ca8d",
+  "section_title": "Sec1",
+  "section_path": "Sec1",
+  "source_text": "BM25 is a lexical ranking function used for keyword search.\n",
+  "physical_page_indices": [
+   0
+  ],
+  "page_labels": [
+   null
+  ],
+  "start_physical_page_index": 0,
+  "end_physical_page_index": 0,
+  "source_start_offset": 0,
+  "source_end_offset": 60,
+  "text_hash": "7d1d912bf145bc89",
+  "extraction_mode": "chunk",
+  "retrieval_method": "rerank",
+  "bm25_rank": 3,
+  "dense_rank": null,
+  "bm25_score": 0.1301348030279779,
+  "dense_score": null,
+  "hybrid_score": 0.015873015873015872,
+  "rerank_score": 0.25000074130795846,
+  "rerank_rank": 3,
+  "contributing_retrievers": [
+   "bm25"
+  ],
+  "validation_status": "valid_with_warnings",
+  "warnings": [
+   "Printed page labels unavailable"
+  ],
+  "query": "what is the limit conflict_marker_a conflict_marker_b",
+  "created_at": "2026-12-20T08:18:26.805763Z",
+  "updated_at": "2026-12-20T08:18:26.960257Z",
+  "stale": false
+ }
+}

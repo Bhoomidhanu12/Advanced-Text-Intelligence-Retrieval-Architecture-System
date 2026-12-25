@@ -1,0 +1,10 @@
+{
+ "http_status": 404,
+ "body": {
+  "error": {
+   "code": "evidence_not_found",
+   "message": "Evidence not found",
+   "details": {}
+  }
+ }
+}

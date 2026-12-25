@@ -1,0 +1,23 @@
+{
+  "http_status": 422,
+  "body": {
+    "error": {
+      "code": "validation_error",
+      "message": "Request validation failed: body.max_iterations: must be <= 3 (the configured maximum, see GET /api/qa/agentic/config)",
+      "details": {
+        "errors": [
+          {
+            "loc": [
+              "body",
+              "max_iterations"
+            ],
+            "msg": "Input should be less than or equal to 3",
+            "type": "less_than_equal"
+          }
+        ],
+        "total_errors": 1,
+        "maximum": 3
+      }
+    }
+  }
+}

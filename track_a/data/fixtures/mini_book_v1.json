@@ -1,0 +1,98 @@
+{
+  "fixture_id": "mini_book_v1",
+  "role": "ci_unit_tests_only_not_searchtome",
+  "book_id": "fixture_book_01",
+  "book_name": "Teaching in a Digital Age (FIXTURE)",
+  "nodes": [
+    {
+      "node_id": "ch1",
+      "title": "Chapter 1: Fundamental Change in Education",
+      "display": "1 Chapter 1: Fundamental Change in Education",
+      "parent_id": null,
+      "children": ["sec1_1", "sec1_2"],
+      "is_leaf": false
+    },
+    {
+      "node_id": "sec1_1",
+      "title": "Change forces",
+      "display": "1.1 Change forces",
+      "parent_id": "ch1",
+      "children": [],
+      "is_leaf": true,
+      "section_path": "Chapter 1 / Change forces",
+      "page_start": 1,
+      "page_end": 2,
+      "text": "Change forces reshape education systems."
+    },
+    {
+      "node_id": "sec1_2",
+      "title": "Step seven: design course structure and learning",
+      "display": "12.9 Step seven: design course structure and learning",
+      "parent_id": "ch1",
+      "children": [],
+      "is_leaf": true,
+      "section_path": "Chapter 1 / Step seven",
+      "page_start": 3,
+      "page_end": 4,
+      "text": "Suggested time allocation for students studying a course or program."
+    },
+    {
+      "node_id": "ch2",
+      "title": "Chapter 2: Nested",
+      "display": "2 Chapter 2: Nested",
+      "parent_id": null,
+      "children": ["sec2_1", "sec2_1_dup"],
+      "is_leaf": false
+    },
+    {
+      "node_id": "sec2_1",
+      "title": "Overview",
+      "display": "2.1 Overview",
+      "parent_id": "ch2",
+      "children": [],
+      "is_leaf": true,
+      "section_path": "Chapter 2 / Overview",
+      "page_start": 5,
+      "page_end": 5,
+      "text": "Overview of nested sections."
+    },
+    {
+      "node_id": "sec2_1_dup",
+      "title": "Overview",
+      "display": "2.2 Overview",
+      "parent_id": "ch2",
+      "children": [],
+      "is_leaf": true,
+      "section_path": "Chapter 2 / Overview (dup title)",
+      "page_start": 6,
+      "page_end": 6,
+      "text": "Second overview with duplicate title but distinct display."
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "fq1",
+      "split": "train",
+      "query": "What is the suggested time allocation for students studying a course or program?",
+      "gold_leaf_id": "sec1_2",
+      "gold_display": "12.9 Step seven: design course structure and learning",
+      "task_type": "toc_conditioned"
+    },
+    {
+      "query_id": "fq2",
+      "split": "dev",
+      "query": "What reshapes education systems?",
+      "gold_leaf_id": "sec1_1",
+      "gold_display": "1.1 Change forces",
+      "task_type": "corpus_ingestion"
+    },
+    {
+      "query_id": "fq3",
+      "split": "test",
+      "query": "Where is the nested second overview?",
+      "gold_leaf_id": "sec2_1_dup",
+      "gold_display": "2.2 Overview",
+      "task_type": "toc_conditioned"
+    }
+  ]
+}

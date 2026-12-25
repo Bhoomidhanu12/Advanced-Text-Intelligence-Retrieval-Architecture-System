@@ -1,0 +1,286 @@
+{
+  "http_status": 200,
+  "body": {
+    "execution_id": "fc2950bf154d4063b4758aece958a286",
+    "question": "Compare lexical matching and budget planning",
+    "subquestions": [
+      {
+        "subquestion_id": "0b60d635425912f8",
+        "text": "What is lexical matching?",
+        "purpose": "compare_basis",
+        "dependency_ids": [],
+        "status": "complete"
+      },
+      {
+        "subquestion_id": "7f6108d8b0803bdf",
+        "text": "What is budget planning?",
+        "purpose": "compare_aspect",
+        "dependency_ids": [],
+        "status": "complete"
+      },
+      {
+        "subquestion_id": "425853e192f93174",
+        "text": "How do lexical matching and budget planning relate or differ?",
+        "purpose": "compare_aspect",
+        "dependency_ids": [],
+        "status": "complete"
+      }
+    ],
+    "answer": "Based on the evidence: Retrieval uses lexical matching and dense vectors for ranking.",
+    "status": "answered",
+    "claims": [
+      {
+        "claim_id": "c1",
+        "claim_text": "Retrieval uses lexical matching and dense vectors for ranking.",
+        "supporting_evidence_ids": [
+          "780bf46cb103ad2bb999"
+        ],
+        "citation_ids": [
+          "0a42584f3e7a9e704123"
+        ],
+        "support_status": "supported"
+      }
+    ],
+    "citations": [
+      {
+        "citation_id": "0a42584f3e7a9e704123",
+        "evidence_id": "780bf46cb103ad2bb999",
+        "document_id": "63795e56bcce43bd9c326f80fcf0b221",
+        "chunk_id": "2030460056a5478944f4",
+        "section_title": "Sec2",
+        "section_path": "Sec2",
+        "physical_page_indices": [
+          1
+        ],
+        "page_labels": [
+          null
+        ],
+        "source_start_offset": 64,
+        "source_end_offset": 127,
+        "display_label": "a.pdf \u2014 Sec2 \u2014 physical p. 1",
+        "validation_status": "valid_with_warnings",
+        "warnings": [],
+        "created_at": "2026-12-20T09:16:16.449350Z",
+        "updated_at": "2026-12-20T09:16:16.647644Z",
+        "stale": false
+      }
+    ],
+    "verification_summaries": [
+      {
+        "claim_id": "c1",
+        "claim_text": "Retrieval uses lexical matching and dense vectors for ranking.",
+        "evidence_ids_examined": [
+          "780bf46cb103ad2bb999"
+        ],
+        "citation_ids_examined": [
+          "0a42584f3e7a9e704123"
+        ],
+        "outcome": "supported",
+        "explanation": "Structural overlap 1.00 with validated evidence",
+        "verifier_method": "structural_overlap_v1",
+        "verified_at": "2026-12-20T09:16:16.670826Z",
+        "warnings": [],
+        "attempts": 1,
+        "error": null
+      }
+    ],
+    "evidence_ids": [
+      "780bf46cb103ad2bb999",
+      "c0e2be530a3c4338a2ab",
+      "c7f312fb7677878c8fb2"
+    ],
+    "evidence": [
+      {
+        "evidence_id": "780bf46cb103ad2bb999",
+        "document_id": "63795e56bcce43bd9c326f80fcf0b221",
+        "chunk_id": "2030460056a5478944f4",
+        "node_id": "ea69640b0fc38c03",
+        "section_title": "Sec2",
+        "section_path": "Sec2",
+        "source_text": "Retrieval uses lexical matching and dense vectors for ranking.\n",
+        "physical_page_indices": [
+          1
+        ],
+        "page_labels": [
+          null
+        ],
+        "start_physical_page_index": 1,
+        "end_physical_page_index": 1,
+        "source_start_offset": 64,
+        "source_end_offset": 127,
+        "text_hash": "7e3fb6535906d5be",
+        "extraction_mode": "chunk",
+        "retrieval_method": "hybrid",
+        "bm25_rank": 1,
+        "dense_rank": 2,
+        "bm25_score": 0.986149852830098,
+        "dense_score": 0.018095791339874268,
+        "hybrid_score": 0.03252247488101534,
+        "rerank_score": null,
+        "rerank_rank": null,
+        "contributing_retrievers": [
+          "bm25",
+          "dense"
+        ],
+        "validation_status": "valid_with_warnings",
+        "warnings": [
+          "Printed page labels unavailable"
+        ],
+        "query": "What is lexical matching?",
+        "created_at": "2026-12-20T09:16:16.446272Z",
+        "updated_at": "2026-12-20T09:16:16.584492Z",
+        "stale": false
+      },
+      {
+        "evidence_id": "c0e2be530a3c4338a2ab",
+        "document_id": "63795e56bcce43bd9c326f80fcf0b221",
+        "chunk_id": "d5b6ebedcef19fbd903e",
+        "node_id": "e16e45d5dd40f8b1",
+        "section_title": "Sec1",
+        "section_path": "Sec1",
+        "source_text": "The author explains the central argument with clear reasoning.\n",
+        "physical_page_indices": [
+          0
+        ],
+        "page_labels": [
+          null
+        ],
+        "start_physical_page_index": 0,
+        "end_physical_page_index": 0,
+        "source_start_offset": 0,
+        "source_end_offset": 63,
+        "text_hash": "08ffdc859e77e9d5",
+        "extraction_mode": "chunk",
+        "retrieval_method": "hybrid",
+        "bm25_rank": null,
+        "dense_rank": 1,
+        "bm25_score": null,
+        "dense_score": 0.06490237265825272,
+        "hybrid_score": 0.01639344262295082,
+        "rerank_score": null,
+        "rerank_rank": null,
+        "contributing_retrievers": [
+          "dense"
+        ],
+        "validation_status": "valid_with_warnings",
+        "warnings": [
+          "Printed page labels unavailable"
+        ],
+        "query": "What is lexical matching?",
+        "created_at": "2026-12-20T09:16:16.439223Z",
+        "updated_at": "2026-12-20T09:16:16.596403Z",
+        "stale": false
+      },
+      {
+        "evidence_id": "c7f312fb7677878c8fb2",
+        "document_id": "63795e56bcce43bd9c326f80fcf0b221",
+        "chunk_id": "526b183d0b0cea22d305",
+        "node_id": "78597268fc6e0b92",
+        "section_title": "Sec3",
+        "section_path": "Sec3",
+        "source_text": "Budget planning requires careful forecasting every quarter.\n",
+        "physical_page_indices": [
+          2
+        ],
+        "page_labels": [
+          null
+        ],
+        "start_physical_page_index": 2,
+        "end_physical_page_index": 2,
+        "source_start_offset": 128,
+        "source_end_offset": 188,
+        "text_hash": "7db1774e89e9636a",
+        "extraction_mode": "chunk",
+        "retrieval_method": "hybrid",
+        "bm25_rank": 1,
+        "dense_rank": null,
+        "bm25_score": 1.1009172925991177,
+        "dense_score": null,
+        "hybrid_score": 0.01639344262295082,
+        "rerank_score": null,
+        "rerank_rank": null,
+        "contributing_retrievers": [
+          "bm25"
+        ],
+        "validation_status": "valid_with_warnings",
+        "warnings": [
+          "Printed page labels unavailable"
+        ],
+        "query": "What is budget planning?",
+        "created_at": "2026-12-20T09:16:16.443231Z",
+        "updated_at": "2026-12-20T09:16:16.619765Z",
+        "stale": false
+      }
+    ],
+    "iteration_count": 1,
+    "stopping_reason": "all_claims_verified",
+    "retrieval_action_count": 3,
+    "total_duration_ms": 103.569,
+    "warnings": [],
+    "metadata": {
+      "complexity": "comparative",
+      "stage_timings_ms": {
+        "decomposition_ms": 0.563,
+        "generation_ms": 0.096,
+        "verification_ms": 0.059,
+        "total_ms": 103.569
+      },
+      "model_metadata": {
+        "llm_backend": "mock",
+        "llm_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "verifier": "structural_overlap_v1",
+        "generation_calls": 1,
+        "llm_invoked": true,
+        "llm_effective_backend": "mock",
+        "llm_effective_kind": "mock",
+        "llm_effective_model_id": "mock/Qwen/Qwen2.5-1.5B-Instruct",
+        "backend_kinds": {
+          "embedding": "mock",
+          "llm": "mock"
+        }
+      },
+      "max_iterations": 3,
+      "max_subquestions": 5
+    },
+    "backends": [
+      {
+        "component": "embedding",
+        "kind": "mock",
+        "state": "loaded",
+        "backend": "mock",
+        "configured_backend": "mock",
+        "model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+        "configured_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+        "model_revision": "mock-1",
+        "device": null,
+        "model_loaded": true,
+        "identity_source": "instance",
+        "error_code": null,
+        "error": null,
+        "inference_calls": 6,
+        "inference_failures": 0,
+        "inference_succeeded": true,
+        "last_error": null
+      },
+      {
+        "component": "llm",
+        "kind": "mock",
+        "state": "loaded",
+        "backend": "mock",
+        "configured_backend": "mock",
+        "model_id": "mock/Qwen/Qwen2.5-1.5B-Instruct",
+        "configured_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "model_revision": null,
+        "device": null,
+        "model_loaded": true,
+        "identity_source": "instance",
+        "error_code": null,
+        "error": null,
+        "inference_calls": 3,
+        "inference_failures": 0,
+        "inference_succeeded": true,
+        "last_error": null
+      }
+    ]
+  }
+}

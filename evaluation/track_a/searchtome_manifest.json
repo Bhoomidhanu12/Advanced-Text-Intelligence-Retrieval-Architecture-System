@@ -1,0 +1,118 @@
+{
+  "manifest_version": "track_a_searchtome_v2",
+  "inspected_at": "2026-12-16",
+  "updated_at": "2026-12-16",
+  "paper": {
+    "arxiv": "2609.03874",
+    "version": "v2",
+    "expected_books": 18,
+    "expected_domains": [
+      "Education",
+      "Finance",
+      "Law",
+      "Medicine",
+      "Natural Sciences",
+      "Social Sciences"
+    ],
+    "books_per_domain": 3
+  },
+  "official_sources": [
+    {
+      "id": "anonymous_4open",
+      "url": "https://anonymous.4open.science/r/s_331/README.md",
+      "role": "paper-cited code + benchmark",
+      "status": "unavailable",
+      "http_status": 404,
+      "notes": "Expired anonymous review repository; primary official link from arXiv abstract."
+    }
+  ],
+  "candidate_releases_inspected": [
+    {
+      "id": "meghanadh_hf",
+      "url": "https://huggingface.co/datasets/meghanadh/SearchTome",
+      "license": "CC BY-SA 4.0",
+      "status": "downloaded_audited_related_revised",
+      "author_associated": true,
+      "explicit_claim_complete_18_book_table1": false,
+      "domains": 6,
+      "books_per_domain": 1,
+      "total_source_textbooks": 6,
+      "pinned_revision": "48d3b3545950b3857dc3657fb22e4b79b8ed8df5",
+      "revision_last_modified_utc": "2026-10-11T08:05:46+00:00",
+      "download_date_utc": "2026-12-16T14:42:51.728547+00:00",
+      "local_path": "evaluation/track_a/source_audit/raw",
+      "download_manifest": "evaluation/track_a/source_audit/download_manifest.json",
+      "source_audit": "evaluation/track_a/source_audit/search_tome_source_audit.md",
+      "integrity_report": "evaluation/track_a/source_audit/dataset_integrity_report.md",
+      "measured_counts": {
+        "corpus_rows": 413,
+        "train": 4405,
+        "dev": 1056,
+        "test": 6005,
+        "total_rows": 11879
+      },
+      "schema": "flat title/content corpus + gold_doc_title queries",
+      "complete_toc_hierarchy": false,
+      "equivalence_to_paper_searchtome": false,
+      "source_audit_classification": "C_RELATED_REVISED_DATASET",
+      "overlapping_table1_titles": [
+        "Principles of Financial Accounting",
+        "Nursing Assistant",
+        "Foundations of Aural Skills"
+      ],
+      "hf_only_not_in_table1": [
+        "Action Research",
+        "Introduction to Intellectual Property",
+        "Introduction to Soil Science"
+      ],
+      "reasons_not_equivalent": [
+        "Paper Table 1 lists 18 books; this release has 6 (1 per domain).",
+        "Three HF textbooks are not in Table 1.",
+        "Corpus doc counts disagree with paper leaf counts for overlapping books.",
+        "No complete ToC hierarchy / leaf-id protocol matching paper Table 2.",
+        "Test scale 6005 vs paper Table 1 test sum on order of ~1e5.",
+        "Must not be labeled the original complete 18-book SearchTome protocol."
+      ],
+      "downloaded_for_training": false,
+      "approved_for_paper_protocol_training": false
+    },
+    {
+      "id": "sgk86_subset",
+      "url": "https://huggingface.co/datasets/SGK86/searchtome-subset",
+      "status": "community_rebuild_not_official",
+      "notes": "Self-described independent scaled-down rebuild. Forbidden as substitute for official complete benchmark.",
+      "downloaded_for_training": false
+    }
+  ],
+  "local_assets": {
+    "official_18_book_searchtome": {
+      "present": false,
+      "books_obtained": 0,
+      "domains_covered": [],
+      "train_count": null,
+      "dev_count": null,
+      "test_count": null
+    },
+    "meghanadh_hf_related_release": {
+      "present": true,
+      "path": "evaluation/track_a/source_audit/raw",
+      "books": 6,
+      "domains": 6,
+      "role": "audited related revised dataset — not paper Table 1 equivalent",
+      "classification": "C_RELATED_REVISED_DATASET"
+    },
+    "synthetic_fixture_for_ci": {
+      "path": "track_a/data/fixtures/mini_book_v1.json",
+      "role": "unit tests only — not SearchTome",
+      "books": 1
+    }
+  },
+  "access_blocker": {
+    "summary": "Paper-cited anonymous.4open.science release is gone; meghanadh/SearchTome is available but classified RELATED REVISED (6-book flat corpora, no complete ToC) — not a substitute for the 18-book paper protocol.",
+    "legal_alternatives": [
+      "Rebuild from open textbooks named in Table 1 + regenerate Mixtral questions (PARTIAL only, with full deviation log).",
+      "Run a separate non-paper experiment on meghanadh/SearchTome under its own protocol — never labeled paper-exact SearchTome without protocol change approval."
+    ],
+    "fabricated_labels": false
+  }
+}

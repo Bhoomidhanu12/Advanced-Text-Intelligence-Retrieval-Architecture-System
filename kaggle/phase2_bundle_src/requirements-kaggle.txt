@@ -1,0 +1,12 @@
+# Install on Kaggle (GPU T4, Internet ON) from the bundle root:  pip install -r requirements-kaggle.txt
+#
+# These are the project's own EXACT pins (the same files the repository tests against), not ranges.
+# torch is deliberately absent: the Kaggle image ships a CUDA build; do not reinstall it. Record
+# `pip freeze` and torch.__version__ with the results (the notebook records package versions).
+#
+# UNVERIFIED: these pins have not yet been installed on the Kaggle image's Python (3.13 on 2026-12-18);
+# they can replace numpy/pydantic preinstalled there. If pip fails or changes torch, STOP and report it;
+# do not loosen pins silently. The earlier historical run used unpinned ranges and is not evidence for this file.
+-r backend/requirements-dev.txt
+-r backend/requirements-gpu.txt
+# Not required by the project code, deliberately omitted: accelerate, bitsandbytes, peft, faiss, qdrant-client, liteparse

@@ -1,0 +1,85 @@
+{
+  "http_status": 200,
+  "body": {
+    "execution_id": "659e88b6a7cd4dc5b642265dd343c28d",
+    "question": "Compare lexical matching and budget planning and forecasting",
+    "subquestions": [
+      {
+        "subquestion_id": "5cc96a20554e4b42",
+        "text": "What is lexical matching?",
+        "purpose": "compare_basis",
+        "dependency_ids": [],
+        "status": "pending"
+      },
+      {
+        "subquestion_id": "1a70e84b379ef206",
+        "text": "What is budget planning and forecasting?",
+        "purpose": "compare_aspect",
+        "dependency_ids": [],
+        "status": "pending"
+      },
+      {
+        "subquestion_id": "d168e65e203565e0",
+        "text": "How do lexical matching and budget planning and forecasting relate or differ?",
+        "purpose": "compare_aspect",
+        "dependency_ids": [],
+        "status": "pending"
+      }
+    ],
+    "answer": "Unresolved parts: What is lexical matching?; What is budget planning and forecasting?; How do lexical matching and budget planning and forecasting relate or differ?",
+    "status": "execution_limit_reached",
+    "claims": [],
+    "citations": [],
+    "verification_summaries": [],
+    "evidence_ids": [],
+    "evidence": [],
+    "iteration_count": 0,
+    "stopping_reason": "execution_timeout",
+    "retrieval_action_count": 0,
+    "total_duration_ms": 1.096,
+    "warnings": [],
+    "metadata": {
+      "complexity": "comparative",
+      "stage_timings_ms": {
+        "decomposition_ms": 0.525,
+        "total_ms": 1.096
+      },
+      "model_metadata": {
+        "llm_backend": "mock",
+        "llm_model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "verifier": "structural_overlap_v1",
+        "generation_calls": 0,
+        "llm_invoked": false,
+        "llm_effective_backend": null,
+        "llm_effective_kind": null,
+        "llm_effective_model_id": null,
+        "backend_kinds": {
+          "embedding": "mock"
+        }
+      },
+      "max_iterations": 3,
+      "max_subquestions": 5
+    },
+    "backends": [
+      {
+        "component": "embedding",
+        "kind": "mock",
+        "state": "loaded",
+        "backend": "mock",
+        "configured_backend": "mock",
+        "model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+        "configured_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+        "model_revision": "mock-1",
+        "device": null,
+        "model_loaded": true,
+        "identity_source": "instance",
+        "error_code": null,
+        "error": null,
+        "inference_calls": 1,
+        "inference_failures": 0,
+        "inference_succeeded": true,
+        "last_error": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "http_status": 200,
+ "body": {
+  "enabled": true,
+  "backend": "mock",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": null,
+  "device_resolved": "cpu",
+  "loaded": true,
+  "max_new_tokens": 512,
+  "temperature": 0.1,
+  "max_evidence_count": 5,
+  "max_evidence_chars": 6000,
+  "max_question_chars": 2000,
+  "app_env": "development",
+  "mock_allowed": true,
+  "backend_kind": "mock",
+  "effective_model_id": "mock/Qwen/Qwen2.5-1.5B-Instruct",
+  "model_state": "loaded",
+  "backend_error": null
+ }
+}

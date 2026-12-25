@@ -1,0 +1,82 @@
+# Single-host deployment for a trusted user. STAIR has NO AUTHENTICATION: keep it on
+# 127.0.0.1, or put an authenticating proxy in front of it (docs/SECURITY.md).
+#
+#   cp .env.production.example .env.production
+#   docker compose -f docker-compose.prod.yml --env-file .env.production up -d --build
+#   add --profile durable for PostgreSQL and Qdrant
+
+name: stair-prod
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "${STAIR_BIND:-127.0.0.1}:${STAIR_PORT:-8080}:8080"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend
+      args:
+        PROFILE: ${STAIR_BACKEND_PROFILE:-real}
+    environment:
+      APP_ENV: production
+      LOG_FORMAT: ${LOG_FORMAT:-json}
+      API_DOCS_ENABLED: "false"
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-["localhost","127.0.0.1"]}
+      DOCUMENT_METADATA_BACKEND: ${DOCUMENT_METADATA_BACKEND:-filesystem}
+      VECTOR_STORE_BACKEND: ${VECTOR_STORE_BACKEND:-numpy}
+      DATABASE_URL: ${DATABASE_URL:-}
+      QDRANT_URL: ${QDRANT_URL:-}
+      EMBEDDING_MODEL_REVISION: ${EMBEDDING_MODEL_REVISION:-1110a243fdf4706b3f48f1d95db1a4f5529b4d41}
+      RERANKER_MODEL_REVISION: ${RERANKER_MODEL_REVISION:-233902d25c440f23af6f7d6e94d2946bac0bee0a}
+      LLM_MODEL_REVISION: ${LLM_MODEL_REVISION:-989aa7980e4cf806f80c7fef2b1adb7bc71aa306}
+      LLM_MAX_EVIDENCE_COUNT: ${LLM_MAX_EVIDENCE_COUNT:-5}
+      LLM_MAX_EVIDENCE_CHARS: ${LLM_MAX_EVIDENCE_CHARS:-6000}
+      HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-0}
+    volumes:
+      - stair_data:/data
+      - stair_models:/models
+    mem_limit: ${BACKEND_MEM_LIMIT:-10g}
+    stop_grace_period: 60s
+    depends_on:
+      postgres:
+        condition: service_healthy
+        required: false
+      qdrant:
+        condition: service_started
+        required: false
+    restart: unless-stopped
+
+  # Not published: reachable only from the other containers.
+  postgres:
+    image: postgres:16.6
+    profiles: [durable]
+    environment:
+      POSTGRES_USER: stair
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-}
+      POSTGRES_DB: stair
+    volumes:
+      - stair_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U stair -d stair"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  qdrant:
+    image: qdrant/qdrant:v1.13.2
+    profiles: [durable]
+    volumes:
+      - stair_qdrant:/qdrant/storage
+    restart: unless-stopped
+
+volumes:
+  stair_data:
+  stair_models:
+  stair_pg:
+  stair_qdrant:

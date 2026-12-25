@@ -1,0 +1,14 @@
+{
+ "http_status": 409,
+ "body": {
+  "error": {
+   "code": "dense_index_unavailable",
+   "message": "Dense index missing for: 7fb4b044d01b4cec810ded9585722f4d. Run POST /api/documents/{id}/dense-index.",
+   "details": {
+    "document_ids": [
+     "7fb4b044d01b4cec810ded9585722f4d"
+    ]
+   }
+  }
+ }
+}

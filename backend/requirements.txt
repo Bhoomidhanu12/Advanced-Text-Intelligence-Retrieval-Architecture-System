@@ -1,0 +1,21 @@
+# STAIR backend: runtime dependencies for the CPU / mock-capable profile.
+#
+# Python: 3.12 (the only version this project has been run on; see docs/ENVIRONMENT.md).
+# These are the exact versions the backend test suite passed with on 2026-12-20 (Windows, Python 3.12.10).
+# They are tested versions, not minimums. Loosen a pin only after re-running the tests.
+#
+# Real models (sentence-transformers, CrossEncoder, Qwen) are NOT in this file:
+#   - GPU / Kaggle / Colab T4 -> requirements-gpu.txt
+#   - tests and tooling       -> requirements-dev.txt
+# Optional LiteParse + OCRia-nano (not needed by default; pdf_parser_backend=existing):
+#   pip install liteparse==2.25.0   then: lit models pull ocria-nano
+#   On Windows its native module can be blocked by Application Control (docs/ENVIRONMENT.md).
+
+fastapi==0.168.1
+uvicorn[standard]==0.58.0
+python-multipart==0.0.34
+pydantic==2.14.4
+pydantic-settings==2.16.4
+pymupdf==2.2
+rank-bm25==0.2.2
+numpy==2.5.5

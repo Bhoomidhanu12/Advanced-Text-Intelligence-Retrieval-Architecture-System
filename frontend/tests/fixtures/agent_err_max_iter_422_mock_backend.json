@@ -1,0 +1,22 @@
+{
+  "http_status": 422,
+  "body": {
+    "error": {
+      "code": "validation_error",
+      "message": "Request validation failed: body.max_iterations: Input should be less than or equal to 10",
+      "details": {
+        "errors": [
+          {
+            "loc": [
+              "body",
+              "max_iterations"
+            ],
+            "msg": "Input should be less than or equal to 10",
+            "type": "less_than_equal"
+          }
+        ],
+        "total_errors": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "http_status": 404,
+  "body": {
+    "error": {
+      "code": "execution_not_found",
+      "message": "Agent execution not found",
+      "details": {}
+    }
+  }
+}

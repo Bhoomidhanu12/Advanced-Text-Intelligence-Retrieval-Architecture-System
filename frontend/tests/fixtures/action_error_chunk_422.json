@@ -1,0 +1,19 @@
+{
+  "error": {
+    "code": "validation_error",
+    "message": "Request validation failed: query.max_chars: Input should be greater than or equal to 64",
+    "details": {
+      "errors": [
+        {
+          "loc": [
+            "query",
+            "max_chars"
+          ],
+          "msg": "Input should be greater than or equal to 64",
+          "type": "greater_than_equal"
+        }
+      ],
+      "total_errors": 1
+    }
+  }
+}

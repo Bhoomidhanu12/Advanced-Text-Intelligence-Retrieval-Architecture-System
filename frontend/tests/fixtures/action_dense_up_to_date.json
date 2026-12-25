@@ -1,0 +1,14 @@
+{
+  "document_id": "0645f7f4f0c747a1ad388d384888dc81",
+  "indexed": true,
+  "chunk_count": 1,
+  "index_schema_version": "dense_index_v1",
+  "embedding_model_id": "mock/sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dimension": 32,
+  "build_duration_ms": 0.0,
+  "warnings": [
+    "Dense index already up to date; pass force=true to rebuild"
+  ],
+  "stale": false,
+  "backends": []
+}

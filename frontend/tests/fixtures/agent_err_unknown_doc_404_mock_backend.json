@@ -1,0 +1,10 @@
+{
+  "http_status": 404,
+  "body": {
+    "error": {
+      "code": "document_not_found",
+      "message": "Document not found",
+      "details": {}
+    }
+  }
+}

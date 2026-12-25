@@ -1,0 +1,114 @@
+{
+  "evaluation_type": "synthetic_mock",
+  "description": "Labelled agentic QA fixture for M10 mock evaluation. Not real-document or HF-model results.",
+  "disclaimer": "Does not claim hallucination elimination or perfect verification.",
+  "cases": [
+    {
+      "id": "simple_01",
+      "question_type": "simple",
+      "question": "What is the central argument thesis?",
+      "gold_passages": ["The central argument thesis is that learning systems require structure."],
+      "expected_status": "answered",
+      "expects_decomposition": false,
+      "m9_baseline_note": "Single-pass should answer when gold retrieved",
+      "m10_note": "Should skip decomposition; 1 retrieval action"
+    },
+    {
+      "id": "multi_part_01",
+      "question_type": "multi_part",
+      "question": "What is the primary thesis and how is it supported with evidence?",
+      "gold_passages": [
+        "The primary thesis concerns structured retrieval.",
+        "Evidence for the thesis includes section-level citations."
+      ],
+      "expected_status": "answered",
+      "expects_decomposition": true,
+      "m9_baseline_note": "May miss second clause without iteration",
+      "m10_note": "Decomposition + per-subquestion retrieval may improve coverage"
+    },
+    {
+      "id": "multi_hop_01",
+      "question_type": "multi_hop",
+      "question": "How does the second chapter develop the first based on the initial thesis?",
+      "gold_passages": [
+        "Chapter one states the initial thesis about learning.",
+        "Chapter two develops that thesis with comparative analysis."
+      ],
+      "expected_status": "partially_answered",
+      "expects_decomposition": true,
+      "m9_baseline_note": "Single hop may retrieve only one chapter",
+      "m10_note": "Targeted retrieval can add the second hop at latency cost"
+    },
+    {
+      "id": "multi_section_01",
+      "question_type": "multi_section",
+      "question": "Compare the author's main argument across the two chapters",
+      "gold_passages": [
+        "Chapter A argues for sparse lexical retrieval.",
+        "Chapter B argues for dense semantic retrieval."
+      ],
+      "expected_status": "answered",
+      "expects_decomposition": true,
+      "m9_baseline_note": "May cite only one chapter",
+      "m10_note": "Comparative decomposition should retrieve both sides"
+    },
+    {
+      "id": "insufficient_01",
+      "question_type": "insufficient",
+      "question": "What is the exact publication year of the unpublished annex?",
+      "gold_passages": ["Unrelated gardening tips for tomatoes."],
+      "expected_status": "insufficient_evidence",
+      "expects_decomposition": false,
+      "m9_baseline_note": "Should abstain",
+      "m10_note": "Should abstain; extra retrieval must not invent facts"
+    },
+    {
+      "id": "conflicting_01",
+      "question_type": "conflicting",
+      "question": "Is topiczeta supported?",
+      "gold_passages": [
+        "conflict_marker_a supports topiczeta as true.",
+        "conflict_marker_b supports topiczeta as false."
+      ],
+      "expected_status": "conflicting_evidence",
+      "expects_decomposition": false,
+      "m9_baseline_note": "Should disclose conflict",
+      "m10_note": "Verifier must surface contradiction; not resolve silently"
+    },
+    {
+      "id": "misleading_01",
+      "question_type": "misleading",
+      "question": "What does the paper say about neural network accuracy?",
+      "gold_passages": [
+        "The neural network bakery sells accuracy muffins downtown.",
+        "True note: neural network accuracy on the benchmark is 91%."
+      ],
+      "expected_status": "answered",
+      "expects_decomposition": false,
+      "m9_baseline_note": "Lexical similarity may prefer bakery passage",
+      "m10_note": "Additional retrieval may or may not help; measure latency overhead"
+    }
+  ],
+  "metrics_to_compute": [
+    "answer_correctness",
+    "claim_verification_precision",
+    "claim_verification_recall",
+    "citation_validity",
+    "citation_coverage",
+    "sufficiency_classification_accuracy",
+    "abstention_precision_recall",
+    "conflict_detection",
+    "retrieval_actions_per_question",
+    "average_iterations",
+    "retrieval_overhead",
+    "end_to_end_latency_ms",
+    "peak_ram_vram"
+  ],
+  "comparison_arms": ["m9_single_pass", "m10_bounded_agentic"],
+  "result_buckets": {
+    "mock_evaluation": "CI uses MockLLM + structural verifier",
+    "local_model_evaluation": "Optional; not run in CI",
+    "synthetic_fixture_results": "This file",
+    "real_document_evaluation": "Out of band; not claimed here"
+  }
+}
